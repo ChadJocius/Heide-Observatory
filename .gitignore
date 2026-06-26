@@ -6,6 +6,12 @@
 # Local agent/project handoff notes
 STATUS.md
 
+# Local drafts and scratch work
+drafts/
+scratch/
+code/drafts/
+code/scratch/
+
 # Python and notebook byproducts
 __pycache__/
 *.py[cod]
