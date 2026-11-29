@@ -32,6 +32,7 @@ Heide Observatory Style Guide, Version 1.0.
 """
 import argparse
 import math
+import ssl
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -166,8 +167,18 @@ def wms_url(base, layer, srs, box, size, time=None):
     return base + "?" + urllib.parse.urlencode(query)
 
 
+def tls_context():
+    """Use certifi's certificates when present (python.org builds on macOS ship none)."""
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
+
+
 def fetch(force=False):
     DATA.mkdir(exist_ok=True)
+    context = tls_context()
     for name, (base, layer, srs, box, size, time) in SOURCES.items():
         target = DATA / name
         if target.exists() and not force:
@@ -175,7 +186,7 @@ def fetch(force=False):
             continue
         url = wms_url(base, layer, srs, box, size, time)
         print(f"{name}: fetching {url}")
-        with urllib.request.urlopen(url, timeout=600) as response:
+        with urllib.request.urlopen(url, timeout=600, context=context) as response:
             target.write_bytes(response.read())
 
 
@@ -317,13 +328,15 @@ def field_panel(nearside):
     left, upper, _, _ = field_box(draw, (0, 0), camera_field_km(SIDE_SCOPE_FOCAL_MM), "white")
     label(draw, (left + 30, upper + 24), "Camera on the side telescope", size=58)
     clavius = moon_to_sky(CLAVIUS[0], CLAVIUS[1])
-    _, _, right, lower = field_box(draw, clavius, camera_field_km(FOCAL_LENGTH_MM), "white",
-                                   dashed=True)
+    dashed_left, _, right, lower = field_box(draw, clavius, camera_field_km(FOCAL_LENGTH_MM),
+                                             "white", dashed=True)
     label(draw, (right + 20, lower + 10), "Same camera on the 17-inch", size=54, anchor="lt")
-    _, small_upper, small_right, small_lower = field_box(draw, clavius, FRAME_KM,
-                                                         (226, 230, 240), width=6)
-    label(draw, (small_right + 24, (small_upper + small_lower) / 2), "Pictures 1–3",
-          size=50, anchor="lm")
+    small_left, small_upper, _, small_lower = field_box(draw, clavius, FRAME_KM,
+                                                        (226, 230, 240), width=6)
+    middle = (small_upper + small_lower) / 2
+    draw.line([(dashed_left - 30, middle), (small_left - 8, middle)],
+              fill=(226, 230, 240), width=5)
+    label(draw, (dashed_left - 44, middle), "Pictures 1–3", size=50, anchor="rm")
     return image
 
 
@@ -375,10 +388,11 @@ def copy():
             ("3  Clavius laid over home",
              "Clavius drawn flat at the same scale, centered on the observatory. Its rim "
              "would enclose the lakeshore from Chicago to Milwaukee."),
-            ("4  The whole Moon in our camera",
-             "Our camera rides on a small telescope beside the big one, and its view "
-             "(solid box) just fits the whole Moon. On the 17-inch telescope it would see "
-             "only the dashed box. The small box marks pictures 1–3."),
+            ("4  The Moon in our camera",
+             "Our camera rides on a small telescope beside the big one. Its view (solid "
+             "box) is just too short for the whole Moon, which spills over the top and "
+             "bottom. On the 17-inch telescope it would see only the dashed box. The small "
+             "box marks pictures 1–3."),
         ],
         "technical": (
             f"How this was made. Pictures 1–3 are each {FRAME_KM[0]:.0f} km wide, an angle "
@@ -482,8 +496,8 @@ def build(version, preview_only=False):
     put(MARGIN_IN, MARGIN_IN, text["title"], 98, WHITE, semibold)
     y = paragraph(MARGIN_IN, MARGIN_IN + 1.6, text["question"], 30, LIGHT_GRAY, regular,
                   "EBGaramond-Regular.ttf", content, leading=1.25)
-    y = paragraph(MARGIN_IN, y + 0.08, text["simulated"], 22, LIGHT_INDIGO, italic,
-                  "EBGaramond-Italic.ttf", content)
+    y = paragraph(MARGIN_IN, y + 0.08, text["simulated"], 22, LIGHT_GRAY, regular,
+                  "EBGaramond-Regular.ttf", content)
 
     grid_top = y + 0.3
     caption_height = 2.45
