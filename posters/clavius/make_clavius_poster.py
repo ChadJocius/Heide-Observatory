@@ -420,10 +420,8 @@ def copy():
             "tested the generator, computed the scales and resolution limits, composed "
             "the pictures and layout, and drafted the text, working from public NASA and "
             "Arizona State University imagery, PlaneWave’s CDK17 specifications, and the "
-            "observatory’s equipment records. The highest data classification under SYS "
-            "1031 of anything provided is Low Risk. William Parker, Associate Professor "
-            "of Physics, is the author; he reviewed, edited, and takes responsibility for "
-            "the final content."),
+            "observatory’s equipment records. William Parker, Observatory Director, is the "
+            "author; he reviewed, edited, and takes responsibility for the final content."),
     }
 
 
