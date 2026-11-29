@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the "Looking back from Clavius" poster (18 x 24 in, portrait).
+"""Build the "Looking back from the Moon" poster (18 x 24 in, portrait).
 
 The observatory's 17-inch telescope, turned around: four panels at one
 angular scale.
@@ -368,7 +368,7 @@ def copy():
     side = camera_field_arcsec(SIDE_SCOPE_FOCAL_MM)
     main = camera_field_arcsec(FOCAL_LENGTH_MM)
     return {
-        "title": "Looking back from Clavius",
+        "title": "Looking back from the Moon",
         "question": ("Our 17-inch telescope shows craters on the Moon. Carry it to the "
                      "Moon, point it back at Kenosha, and could it see the observatory? "
                      "Make a guess, then read picture 2."),
@@ -380,7 +380,7 @@ def copy():
              f"across. It lies near the Moon’s southern edge, so we see it at a slant and "
              f"it looks half as tall as it is wide. The air above the telescope blurs away "
              f"anything smaller than about {ground:.0f} km."),
-            ("2  Home, seen from Clavius",
+            ("2  Home, seen from the Moon",
              f"The same telescope, standing in Clavius and aimed back at us. Our air is "
              f"now at the far end, where it barely blurs the view, so the finest detail is "
              f"about {space:.1f} km, a third of a mile. The whole observatory is far "

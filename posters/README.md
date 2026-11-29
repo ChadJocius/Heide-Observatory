@@ -21,4 +21,4 @@ was built from.
 
 | Poster | Folder |
 | :---- | :---- |
-| Looking back from Clavius | `clavius/` |
+| Looking back from the Moon | `clavius/` |

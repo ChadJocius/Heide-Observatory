@@ -1,4 +1,4 @@
-# Looking back from Clavius
+# Looking back from the Moon
 
 An 18 × 24 in poster that turns the observatory's 17-inch telescope around:
 Clavius as we see it from Kenosha, Kenosha as the same telescope would see it
