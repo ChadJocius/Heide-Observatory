@@ -10,8 +10,11 @@ Shared material:
 - `fonts/eb-garamond/`: EB Garamond (SIL Open Font License, `OFL.txt`), the
   observatory's institutional serif under the Heide Observatory Style Guide.
 - `assets/heide-observatory-logo-2026-black-on-white.png`: the approved logo.
-  Do not stretch, recolor, or redraw it; on a dark background, place it on its
-  own white square.
+  Do not stretch, recolor, or redraw it.
+- `assets/heide-observatory-logo-2026-white-on-transparent.png`: the same seal
+  in white, from the observatory Drive (August 2026), for dark backgrounds. The
+  style guide does not list it yet; the Clavius poster uses it pending Chad's
+  agreement, and `--logo tile` puts the approved mark on a white square instead.
 
 House conventions for posters: 18 × 24 in portrait with 0.125 in bleed; midnight
 blue `#0B1734` ground with white text and light gray `#E2E6F0` and light indigo

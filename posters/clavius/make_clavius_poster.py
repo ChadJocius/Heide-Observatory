@@ -45,7 +45,10 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 OUTPUT = HERE / "output"
 FONTS = HERE.parent / "fonts" / "eb-garamond"
-LOGO = HERE.parent / "assets" / "heide-observatory-logo-2026-black-on-white.png"
+LOGOS = {
+    "tile": HERE.parent / "assets" / "heide-observatory-logo-2026-black-on-white.png",
+    "white": HERE.parent / "assets" / "heide-observatory-logo-2026-white-on-transparent.png",
+}
 
 # --- Physics and geometry -------------------------------------------------
 ARCSEC = math.pi / 648000
@@ -453,7 +456,7 @@ def wrap(text, font_file, size_pt, width_in):
     return lines
 
 
-def build(version, preview_only=False):
+def build(version, preview_only=False, logo_style="white"):
     import matplotlib
     matplotlib.use("Agg")
     from matplotlib import font_manager
@@ -528,17 +531,29 @@ def build(version, preview_only=False):
 
     logo_left = TRIM_IN[0] - MARGIN_IN - tile
     logo_top = TRIM_IN[1] - MARGIN_IN - tile
-    with Image.open(LOGO) as logo:
+    with Image.open(LOGOS[logo_style]) as logo:
         axes = image_axes(logo_left, logo_top, (tile, tile))
-        axes.imshow(np.asarray(logo.convert("RGB")), interpolation="lanczos")
+        # Resample once, here, to the exact print size: Pillow premultiplies
+        # alpha, while matplotlib's resampling rings on the logo's thin strokes.
+        side = round(tile * 300)
+        if logo_style == "tile":
+            pixels = np.asarray(logo.convert("RGB").resize((side, side), Image.LANCZOS))
+        else:
+            pixels = np.asarray(logo.convert("RGBA").resize((side, side), Image.LANCZOS)).copy()
+            pixels[..., :3] = 255
+        axes.imshow(pixels, interpolation="none")
         axes.set_axis_off()
 
     OUTPUT.mkdir(exist_ok=True)
     stem = OUTPUT / f"clavius-poster-{version}"
-    figure.savefig(OUTPUT / "clavius-poster-preview.png", dpi=50, facecolor=MIDNIGHT)
+    figure.savefig(OUTPUT / f"clavius-poster-{version}-preview.png", dpi=50, facecolor=MIDNIGHT)
     if not preview_only:
-        figure.savefig(f"{stem}.pdf", dpi=300, facecolor=MIDNIGHT)
-        figure.savefig(f"{stem}.png", dpi=300, facecolor=MIDNIGHT)
+        for suffix in (".pdf", ".png"):
+            # Write beside the target and rename, so a synced or indexed old copy
+            # is never overwritten in place.
+            partial = stem.with_name(stem.name + ".partial" + suffix)
+            figure.savefig(partial, dpi=300, facecolor=MIDNIGHT)
+            partial.replace(stem.with_suffix(suffix))
     plt.close(figure)
     return footer_top, y
 
@@ -551,11 +566,14 @@ def main():
     build_command = commands.add_parser("build", help="render the poster")
     build_command.add_argument("--version", default="v01")
     build_command.add_argument("--preview-only", action="store_true")
+    build_command.add_argument("--logo", choices=sorted(LOGOS), default="white",
+                               help="tile: approved black-on-white mark on its own white "
+                                    "square; white: the white-on-transparent 2026 mark")
     arguments = parser.parse_args()
     if arguments.command == "fetch":
         fetch(arguments.force)
     else:
-        build(arguments.version, arguments.preview_only)
+        build(arguments.version, arguments.preview_only, arguments.logo)
         print(f"Frame {frame_arcsec():.0f} arcsec; from the ground {ground_fwhm_km():.2f} km; "
               f"from the Moon {space_fwhm_km():.2f} km; output in {OUTPUT}")
 
