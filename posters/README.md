@@ -25,3 +25,4 @@ was built from.
 | Poster | Folder |
 | :---- | :---- |
 | Looking back from the Moon | `clavius/` |
+| Finding Planets | `exoplanets/` |

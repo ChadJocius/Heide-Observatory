@@ -11,7 +11,7 @@ Distance and historical values:
     Moon mean distance 384,400 km (NASA Moon fact sheet);
     1 au = 149,597,870.7 km (IAU 2012 resolution B2);
     61 Cygni 11.4 ly (Gaia DR3 parallax); Delta Cephei ~890 ly;
-    M31 2.5 Mly; M101 / SN 2011fe 21 Mly; 3C 273 z = 0.158 (~2.4 Gly).
+    M31 2.5 Mly; M101 / SN 2011fe 21 Mly; 3C 273 z = 0.158 (light-travel time ~2.0 Gyr).
 
 Usage:
     python3 make_distance_ladder_poster.py            # versioned PDF + PNG
@@ -154,16 +154,18 @@ RUNGS: tuple[Rung, ...] = (
             "At noon in Syene the Sun cast no shadow; at Alexandria it "
             "leaned 7.2°. Eratosthenes turned that angle and the distance "
             "between the towns into Earth's circumference — within a few "
-            "percent."
+            "percent. Cross-check: lasers bounced off satellites now "
+            "measure it to centimeters."
         ),
         icon="earth_shadows",
+        bolt="satellite lasers, 1976",
     ),
     Rung(
         number=3,
         title="The Moon & Sun",
         method="geometry",
         years="~270–150 BC",
-        distance_label="384,400 km",
+        distance_label="1.3 light-seconds (384,400 km)",
         distance_m=3.844e8,
         one_liner="Earth's shadow during eclipses sizes up the Moon.",
         caption=(
@@ -195,7 +197,7 @@ RUNGS: tuple[Rung, ...] = (
         title="The Astronomical Unit",
         method="geometry",
         years="1672–1961",
-        distance_label="149.6 million km",
+        distance_label="8.3 light-minutes",
         distance_m=1.496e11,
         one_liner="One measured distance sets the whole map to scale.",
         caption=(
@@ -260,14 +262,15 @@ RUNGS: tuple[Rung, ...] = (
         title="Redshift",
         method="redshift",
         years="1929",
-        distance_label="2.4 billion ly",
-        distance_m=2.3e25,
+        distance_label="Light left about 2 billion years ago",
+        distance_m=1.87e25,  # light-travel distance, c × 1.98 Gyr
         one_liner="The stretching of light itself becomes the ruler.",
         caption=(
             "Expanding space stretches distant galaxies' light toward the "
             "red. Once supernovae set the expansion rate, redshift alone "
             "is the ruler. Quasar 3C 273 — visible in our telescope — "
-            "lies 2.4 billion light-years away."
+            "is so far away that its light left it about 2 billion years "
+            "ago."
         ),
         icon="quasar",
     ),
@@ -310,7 +313,7 @@ AXIS_ANCHORS: tuple[tuple[float, str], ...] = (
     (np.log10(4.0e16), "Proxima · 4.2 ly"),
     (21.0, "Milky Way · 100,000 ly"),
     (np.log10(2.4e22), "Andromeda · 2.5 million ly"),
-    (np.log10(2.3e25), "3C 273 · 2.4 billion ly"),
+    (np.log10(1.87e25), "3C 273 · light 2 billion years old"),
 )
 
 
