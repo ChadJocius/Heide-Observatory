@@ -21,3 +21,7 @@ __pycache__/
 .ruff_cache/
 .venv/
 venv/
+
+# Poster source downloads and rendered output (rebuild with each poster's script)
+posters/*/data/
+posters/*/output/

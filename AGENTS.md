@@ -22,6 +22,11 @@ workflow, public/private boundary, and agent coordination notes belong in
 - `videos/` contains public exhibit demonstration videos.
 - `code/` contains scripts, notebooks, SVG/DXF outputs, CAD assets, and small
   datasets used for exhibits or fabrication.
+- `posters/` contains one folder per print poster (generator, tests, README),
+  plus the shared fonts and the approved logo. Each poster's downloaded
+  sources (`data/`) and rendered files (`output/`) stay out of git.
+- `kiosks/` contains interactive visitor pages, one folder per kiosk, each
+  runnable from `file://` with its own copy of the fonts it uses.
 - `data/` is currently small, but any expansion needs review before committing.
 - `CLAUDE.md` is the Claude Code entry point. Keep it aligned with this file.
 
