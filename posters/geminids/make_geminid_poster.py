@@ -298,7 +298,7 @@ def draw_night(axes, data):
 
 # --- The poster -----------------------------------------------------------------
 
-def build(version, preview_only=False, logo_style="tile", data=None, output=OUTPUT):
+def build(version, preview_only=False, logo_style="white", data=None, output=OUTPUT):
     import matplotlib
     matplotlib.use("Agg")
     from matplotlib import font_manager
@@ -445,9 +445,9 @@ def main():
     build_command = commands.add_parser("build", help="render the poster")
     build_command.add_argument("--version", default="v01")
     build_command.add_argument("--preview-only", action="store_true")
-    build_command.add_argument("--logo", choices=sorted(LOGOS), default="tile",
-                               help="tile: approved black-on-white mark on its own white "
-                                    "square; white: the white-on-transparent 2026 mark")
+    build_command.add_argument("--logo", choices=sorted(LOGOS), default="white",
+                               help="white: the white-on-transparent 2026 mark; tile: "
+                                    "the black-on-white mark on its own white square")
     arguments = parser.parse_args()
     bottom = build(arguments.version, arguments.preview_only, arguments.logo)
     print(f"Footer ends {bottom:.2f} in from the top; output in {OUTPUT}")

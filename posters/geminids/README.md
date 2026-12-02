@@ -20,9 +20,9 @@ generator),
 written by the kiosk workspace's export from the IMO Meteor Shower Calendar
 2026, the JPL Small-Body Database, and altitudes worked with astropy.
 Nothing on the poster belongs to one year (a test checks this); the kiosk
-carries each year's peak time and Moon. The logo defaults to the approved
-black-on-white mark on a white tile; `--logo white` uses the white mark,
-pending Chad's agreement.
+carries each year's peak time and Moon. The logo defaults to the white mark
+on transparent (William, 2026-12-02); `--logo tile` puts the black-on-white
+mark on a white tile.
 
 Sources: International Meteor Organization, Meteor Shower Calendar 2026;
 NASA JPL Small-Body Database (3200 Phaethon); Hui 2023, AJ 165, 94,
