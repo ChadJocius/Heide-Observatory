@@ -26,3 +26,4 @@ was built from.
 | :---- | :---- |
 | Looking back from the Moon | `clavius/` |
 | Finding Planets | `exoplanets/` |
+| The Geminids | `geminids/` |
