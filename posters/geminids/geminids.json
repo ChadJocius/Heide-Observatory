@@ -357,5 +357,188 @@
   "radiantRiseHourLocal": 17.50000000000001,
   "radiantHighestHourLocal": 25.833333333333403,
   "radiantHighestDegrees": 80.3217540269739
+ },
+ "years": {
+  "status": "derived (astropy): maximum when the Sun reaches the IMO solar longitude; the window of past maxima carried from the IMO 2026 calendar as solar longitudes; Moon at the observatory, every 10 minutes from 4 pm to 8 am Central, illuminated fraction at midnight",
+  "pastMaximaSolarLongitudes": [
+   261.49,
+   262.38
+  ],
+  "rows": [
+   {
+    "year": 2026,
+    "maximumUT": "2026-12-14T13:49",
+    "maximumCentral": "2026-12-14T07:49",
+    "earliestPastMaximumCentral": "2026-12-13T15:00",
+    "latestPastMaximumCentral": "2026-12-14T12:00",
+    "bestNightEvening": "2026-12-13",
+    "moonIlluminatedFraction": 0.22,
+    "moonUpAtStart": true,
+    "moonEvents": [
+     {
+      "hourLocal": 20.6667,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": false
+   },
+   {
+    "year": 2027,
+    "maximumUT": "2027-12-14T20:02",
+    "maximumCentral": "2027-12-14T14:02",
+    "earliestPastMaximumCentral": "2027-12-13T21:12",
+    "latestPastMaximumCentral": "2027-12-14T18:13",
+    "bestNightEvening": "2027-12-14",
+    "moonIlluminatedFraction": 0.97,
+    "moonUpAtStart": false,
+    "moonEvents": [
+     {
+      "hourLocal": 17.5,
+      "event": "rise"
+     }
+    ],
+    "moonUpAt2am": true
+   },
+   {
+    "year": 2028,
+    "maximumUT": "2028-12-14T02:06",
+    "maximumCentral": "2028-12-13T20:06",
+    "earliestPastMaximumCentral": "2028-12-13T03:17",
+    "latestPastMaximumCentral": "2028-12-14T00:16",
+    "bestNightEvening": "2028-12-13",
+    "moonIlluminatedFraction": 0.04,
+    "moonUpAtStart": false,
+    "moonEvents": [
+     {
+      "hourLocal": 30.0,
+      "event": "rise"
+     }
+    ],
+    "moonUpAt2am": false
+   },
+   {
+    "year": 2029,
+    "maximumUT": "2029-12-14T08:14",
+    "maximumCentral": "2029-12-14T02:14",
+    "earliestPastMaximumCentral": "2029-12-13T09:24",
+    "latestPastMaximumCentral": "2029-12-14T06:25",
+    "bestNightEvening": "2029-12-13",
+    "moonIlluminatedFraction": 0.64,
+    "moonUpAtStart": true,
+    "moonEvents": [
+     {
+      "hourLocal": 25.3333,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": false
+   },
+   {
+    "year": 2030,
+    "maximumUT": "2030-12-14T14:32",
+    "maximumCentral": "2030-12-14T08:32",
+    "earliestPastMaximumCentral": "2030-12-13T15:42",
+    "latestPastMaximumCentral": "2030-12-14T12:43",
+    "bestNightEvening": "2030-12-13",
+    "moonIlluminatedFraction": 0.84,
+    "moonUpAtStart": false,
+    "moonEvents": [
+     {
+      "hourLocal": 20.1667,
+      "event": "rise"
+     }
+    ],
+    "moonUpAt2am": true
+   },
+   {
+    "year": 2031,
+    "maximumUT": "2031-12-14T20:39",
+    "maximumCentral": "2031-12-14T14:39",
+    "earliestPastMaximumCentral": "2031-12-13T21:50",
+    "latestPastMaximumCentral": "2031-12-14T18:50",
+    "bestNightEvening": "2031-12-14",
+    "moonIlluminatedFraction": 0.01,
+    "moonUpAtStart": true,
+    "moonEvents": [
+     {
+      "hourLocal": 17.0,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": false
+   },
+   {
+    "year": 2032,
+    "maximumUT": "2032-12-14T02:51",
+    "maximumCentral": "2032-12-13T20:51",
+    "earliestPastMaximumCentral": "2032-12-13T04:02",
+    "latestPastMaximumCentral": "2032-12-14T01:02",
+    "bestNightEvening": "2032-12-13",
+    "moonIlluminatedFraction": 0.92,
+    "moonUpAtStart": true,
+    "moonEvents": [
+     {
+      "hourLocal": 28.6667,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": true
+   },
+   {
+    "year": 2033,
+    "maximumUT": "2033-12-14T09:04",
+    "maximumCentral": "2033-12-14T03:04",
+    "earliestPastMaximumCentral": "2033-12-13T10:14",
+    "latestPastMaximumCentral": "2033-12-14T07:14",
+    "bestNightEvening": "2033-12-13",
+    "moonIlluminatedFraction": 0.44,
+    "moonUpAtStart": false,
+    "moonEvents": [
+     {
+      "hourLocal": 24.5,
+      "event": "rise"
+     }
+    ],
+    "moonUpAt2am": true
+   },
+   {
+    "year": 2034,
+    "maximumUT": "2034-12-14T15:07",
+    "maximumCentral": "2034-12-14T09:07",
+    "earliestPastMaximumCentral": "2034-12-13T16:18",
+    "latestPastMaximumCentral": "2034-12-14T13:18",
+    "bestNightEvening": "2034-12-13",
+    "moonIlluminatedFraction": 0.1,
+    "moonUpAtStart": true,
+    "moonEvents": [
+     {
+      "hourLocal": 19.1667,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": false
+   },
+   {
+    "year": 2035,
+    "maximumUT": "2035-12-14T21:19",
+    "maximumCentral": "2035-12-14T15:19",
+    "earliestPastMaximumCentral": "2035-12-13T22:29",
+    "latestPastMaximumCentral": "2035-12-14T19:30",
+    "bestNightEvening": "2035-12-14",
+    "moonIlluminatedFraction": 1.0,
+    "moonUpAtStart": false,
+    "moonEvents": [
+     {
+      "hourLocal": 16.6667,
+      "event": "rise"
+     },
+     {
+      "hourLocal": 31.5,
+      "event": "set"
+     }
+    ],
+    "moonUpAt2am": true
+   }
+  ]
  }
 }
