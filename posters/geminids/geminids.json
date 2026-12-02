@@ -1565,6 +1565,92 @@
   "radiantEclipticLongitude": 108.66,
   "radiantEclipticLatitude": 10.98
  },
+ "collision": {
+  "approaches": [
+   {
+    "date": "1931-Dec-13",
+    "distanceAU": 0.0384,
+    "speedKilometersPerSecond": 34.6
+   },
+   {
+    "date": "1941-Dec-20",
+    "distanceAU": 0.1885,
+    "speedKilometersPerSecond": 28.6
+   },
+   {
+    "date": "1964-Dec-08",
+    "distanceAU": 0.1313,
+    "speedKilometersPerSecond": 37.8
+   },
+   {
+    "date": "1974-Dec-16",
+    "distanceAU": 0.0547,
+    "speedKilometersPerSecond": 32.4
+   },
+   {
+    "date": "2007-Dec-10",
+    "distanceAU": 0.1209,
+    "speedKilometersPerSecond": 37.4
+   },
+   {
+    "date": "2017-Dec-16",
+    "distanceAU": 0.0689,
+    "speedKilometersPerSecond": 31.9
+   },
+   {
+    "date": "2050-Dec-11",
+    "distanceAU": 0.0826,
+    "speedKilometersPerSecond": 36.2
+   },
+   {
+    "date": "2060-Dec-18",
+    "distanceAU": 0.1111,
+    "speedKilometersPerSecond": 30.6
+   },
+   {
+    "date": "2093-Dec-14",
+    "distanceAU": 0.0198,
+    "speedKilometersPerSecond": 34.2
+   },
+   {
+    "date": "2103-Dec-22",
+    "distanceAU": 0.1715,
+    "speedKilometersPerSecond": 29.0
+   },
+   {
+    "date": "2136-Dec-13",
+    "distanceAU": 0.0551,
+    "speedKilometersPerSecond": 35.4
+   },
+   {
+    "date": "2146-Dec-19",
+    "distanceAU": 0.0903,
+    "speedKilometersPerSecond": 31.2
+   },
+   {
+    "date": "2179-Dec-09",
+    "distanceAU": 0.1906,
+    "speedKilometersPerSecond": 39.6
+   },
+   {
+    "date": "2189-Dec-15",
+    "distanceAU": 0.0355,
+    "speedKilometersPerSecond": 34.8
+   },
+   {
+    "date": "2199-Dec-20",
+    "distanceAU": 0.0949,
+    "speedKilometersPerSecond": 31.0
+   }
+  ],
+  "approachesSource": "JPL Small-Body Database close-approach data, Earth, 1900-2200, within 0.2 AU (queried 2026-12-02)",
+  "potentiallyHazardous": true,
+  "hazardDefinition": "NEAs whose Minimum Orbit Intersection Distance (MOID) with the Earth is 0.05 au or less and whose absolute magnitude (H) is 22.0 or brighter",
+  "hazardSource": "NASA JPL CNEOS, NEO Groups (read 2026-12-02)",
+  "onSentryList": false,
+  "sentrySource": "NASA JPL Sentry, which propagates each orbit at least 100 years ahead looking for possible impacts; Phaethon not on its list (Sentry API, 2026-12-02; Sentry introduction page)",
+  "files": "reference/collision/"
+ },
  "mass": {
   "relations": [
    {
@@ -1676,7 +1762,7 @@
   "stepsFile": "reference/research-2026-12-02/jaxa-isas-destiny-plus-mission-page.html",
   "illustration": {
    "file": "destiny-flyby-jaxa.png",
-   "credit": "Illustration: JAXA, 2018, CC BY 4.0 (via Wikimedia Commons, File:PhaethonFlyby_2-480x392.png)",
+   "credit": "Illustration: JAXA, 2018, CC BY 4.0 (via Wikimedia Commons, File:PhaethonFlyby_2-480x392.png); adapted for a dark background: red and blue labels lightened, outlines added",
    "caption": "JAXA\u2019s 2018 sketch of the flyby. The labels, in Japanese, read: flyby speed over 30 km/s; closest approach 250 to 500 km; asteroid 3200 Phaethon, about 6 km across. JAXA now gives the speed as over 36 km/s.",
    "source": "reference/destiny/ (image and Commons file page, downloaded 2026-12-02)"
   },
