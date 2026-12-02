@@ -1649,7 +1649,9 @@
   "hazardSource": "NASA JPL CNEOS, NEO Groups (read 2026-12-02)",
   "onSentryList": false,
   "sentrySource": "NASA JPL Sentry, which propagates each orbit at least 100 years ahead looking for possible impacts; Phaethon not on its list (Sentry API, 2026-12-02; Sentry introduction page)",
-  "files": "reference/collision/"
+  "files": "reference/collision/",
+  "moonDistanceKilometers": 384400,
+  "moonSource": "NASA NSSDCA Moon Fact Sheet: semimajor axis 0.3844 million km (read 2026-12-02)"
  },
  "mass": {
   "relations": [
