@@ -1664,7 +1664,31 @@
   "plan": "launch in fiscal year 2028 as a rideshare with ESA\u2019s RAMSES spacecraft, fly by the asteroid Apophis, then fly by Phaethon in fiscal year 2030",
   "source": "JAXA DESTINY+ mission site (destiny.isas.jaxa.jp), read 2026-12-02; notice of 2024-10-15",
   "asOf": "2026-12-02",
-  "file": "reference/research-2026-12-02/jaxa-destiny-site-home.html"
+  "file": "reference/research-2026-12-02/jaxa-destiny-site-home.html",
+  "steps": [
+   "Launch from Earth on an H3 rocket, sharing the ride with ESA\u2019s RAMSES, in fiscal year 2028",
+   "Its ion engines reshape its orbit",
+   "A rehearsal flyby of Apophis, the asteroid that passes close to Earth on 13 April 2029",
+   "The main event: a flyby of Phaethon in fiscal year 2030, at over 36 km/s, with two cameras imaging the surface"
+  ],
+  "dust": "A dust analyser built under the University of Stuttgart\u2019s lead, with DLR, samples dust all the way to Phaethon and during the flyby",
+  "stepsSource": "JAXA ISAS, DESTINY+ mission page, and the DESTINY+ site, read 2026-12-02 (launch, ion engines, Apophis rehearsal, over 36 km/s, two cameras, dust analyser)",
+  "stepsFile": "reference/research-2026-12-02/jaxa-isas-destiny-plus-mission-page.html",
+  "illustration": {
+   "file": "destiny-flyby-jaxa.png",
+   "credit": "Illustration: JAXA, 2018, CC BY 4.0 (via Wikimedia Commons, File:PhaethonFlyby_2-480x392.png)",
+   "caption": "JAXA\u2019s 2018 sketch of the flyby. The labels, in Japanese, read: flyby speed over 30 km/s; closest approach 250 to 500 km; asteroid 3200 Phaethon, about 6 km across. JAXA now gives the speed as over 36 km/s.",
+   "source": "reference/destiny/ (image and Commons file page, downloaded 2026-12-02)"
+  },
+  "apophis": {
+   "name": "99942 Apophis (2004 MN4)",
+   "source": "JPL Small-Body Database, queried 2026-12-02",
+   "semiMajorAxisAU": 0.9223592206975018,
+   "eccentricity": 0.1911492279663492,
+   "inclinationDegrees": 3.340996879880978,
+   "ascendingNodeDegrees": 203.8936514240762,
+   "perihelionArgumentDegrees": 126.6795706895841
+  }
  },
  "history": {
   "firstSeen": {
