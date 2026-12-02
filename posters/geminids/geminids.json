@@ -20,12 +20,9 @@
   "brightNote": "known for bright meteors and fireballs"
  },
  "grain": {
-  "text": "most between a grain of sand and a pea",
-  "source": "NASA Science, Meteors and Meteorites: Facts",
-  "status": "sourced (secondary search summary; page to read)",
-  "glowKilometers": 100,
-  "glowMiles": 60,
-  "glowSource": "Encyclopaedia Britannica, meteor"
+  "text": "between the size of a grain of sand and a pea",
+  "source": "NASA Science, Meteors and Meteorites: Facts: \"Most of this comet debris is between the size of a grain of sand and a pea\" (read 2026-12-01)",
+  "status": "sourced"
  },
  "phaethon": {
   "name": "3200 Phaethon (1983 TB)",
@@ -49,7 +46,7 @@
   "heliocentricLongitudeDegrees": 82.0871644530231,
   "earthLongitudeAtMaximumDegrees": 82.19999999999999
  },
- "perihelionGlowSource": "Hui, M.-T. 2023, Perihelion Activity of (3200) Phaethon Is Not Dusty: Evidence from STEREO/COR2 Observations, AJ, doi:10.3847/1538-3881/acae9c",
+ "perihelionGlowSource": "Hui, M.-T. 2023, Perihelion Activity of (3200) Phaethon Is Not Dusty: Evidence from STEREO/COR2 Observations, AJ 165, 94",
  "planetOrbitsAU": {
   "Mercury": 0.387,
   "Venus": 0.723,

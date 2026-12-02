@@ -31,6 +31,8 @@ def every_word(text):
 def test_values_come_from_the_imo_calendar_and_jpl(data):
     text = poster.copy(data)
     assert "35 km per second" in text["streak"]["answer"]
+    assert "grain of sand and a pea" in text["streak"]["answer"]
+    assert "1.7 million miles" in text["rock"]["answer"]
     assert "59 km per second" in text["streak"]["answer"]
     assert "about 6 km (4 miles) across" in text["rock"]["answer"]
     assert "(0.14 AU)" in text["rock"]["answer"]

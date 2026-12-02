@@ -104,11 +104,10 @@ def copy(data):
         "streak": {
             "heading": "1  A streak of light",
             "guess": "How big is the thing that makes a bright streak across the sky?",
-            "answer": (f"Small: {grain['text']}. It meets the air at {speed} km per second "
-                       f"(about {count(round(speed_mph, -3))} miles per hour) and glows "
-                       f"about {grain['glowKilometers']} km ({grain['glowMiles']} miles) up. "
-                       f"Perseids in August arrive at {perseid} km per second; Geminids are slower, "
-                       "and their streaks last longer."),
+            "answer": (f"Small. Most meteors come from bits {grain['text']}. A Geminid "
+                       f"meets the air at {speed} km per second (about "
+                       f"{count(round(speed_mph, -3))} miles per hour). Perseids in August "
+                       f"arrive at {perseid} km per second, so Geminids are the slower."),
             "note": ("Seen: the streak, its speed and its direction. Worked out: the size "
                      "of the grain, from how bright the streak is and how fast it moves."),
             "scale": "Shown at actual size",
@@ -120,12 +119,13 @@ def copy(data):
                        f"about {diameter:.0f} km ({diameter / KILOMETERS_PER_MILE:.0f} miles) "
                        f"across. Every {period_years:.1f} years it swings in to "
                        "a seventh of Earth’s distance from the Sun "
-                       f"({perihelion:.2f} AU). Its path passes within {miss / 1e6:.1f} million km of "
-                       "Earth’s, at the point Earth reaches in mid-December."),
+                       f"({perihelion:.2f} AU). Its path passes within {miss / 1e6:.1f} million km "
+                       f"({miss / KILOMETERS_PER_MILE / 1e6:.1f} million miles) of Earth’s, at the point Earth reaches in mid-December."),
             "unsettled": ("Not yet settled: how a rock made the stream. Near the Sun, "
                           "Phaethon brightens, but the glow looks like gas, not dust."),
             "figure_note": ("Orbits seen from above, drawn from the elements in NASA’s "
-                            "Small-Body Database. Phaethon’s orbit is tilted 22°; the "
+                            f"Small-Body Database. Phaethon’s orbit is tilted "
+                            f"{body['inclinationDegrees']:.0f}°; the "
                             "dashed part lies below Earth’s."),
         },
         "look": {
@@ -153,9 +153,10 @@ def copy(data):
             f"zenithal hourly rate {shower['zhr']}; entry speed {speed} km/s). Phaethon: "
             "NASA JPL Small-Body Database (orbit; diameter from Arecibo radar, Taylor and "
             f"others); found by the IRAS satellite in {body['discovered'][:4]}. The glow "
-            f"near the Sun: {data['perihelionGlowSource']}. Grain size: NASA; glow height: "
-            "Encyclopaedia Britannica. Radiant and Sun heights at 42.6° N, 87.9° W worked "
-            "with astropy. The grains and the streak are drawings, not photographs."),
+            f"near the Sun: {data['perihelionGlowSource']}. Grain size: NASA, Meteors and "
+            "Meteorites: Facts. Radiant and Sun heights at "
+            f"{data['observatory']['latitude']:.1f}° N, "
+            f"{-data['observatory']['longitude']:.1f}° W worked with astropy. The grains and the streak are drawings, not photographs."),
         "credit": ("Charles and Kathryn Heide Observatory, "
                    "Hawthorn Hollow Nature Sanctuary and Arboretum, Kenosha, Wisconsin"),
         "tagline": "Wonder. Observe. Understand.",
@@ -251,10 +252,6 @@ def draw_orbits(axes, data):
     axes.scatter([earth[0]], [earth[1]], s=130, color=WHITE, zorder=4)
     axes.text(earth[0] - 0.12, earth[1] + 0.06, "Earth in mid-December", color=WHITE,
               fontsize=15, va="bottom", ha="right")
-    q = data["phaethon"]["perihelionAU"]
-    index = int(np.argmin(np.hypot(x, y)))
-    axes.text(x[index], y[index] - 0.1, f"closest to the Sun, {q:.2f} AU",
-              color=LIGHT_GRAY, fontsize=13, ha="center", va="top")
     far = int(np.argmax(np.hypot(x, y)))
     axes.text(x[far] + 0.2, y[far] - 0.35, "Phaethon", color=LIGHT_GRAY, fontsize=15,
               ha="left", va="top")

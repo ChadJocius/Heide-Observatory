@@ -14,7 +14,9 @@ python3 make_geminid_poster.py build --version v01
 python3 -m pytest .
 ```
 
-Every number comes from `geminids.json`, the pair's shared data file,
+Every shower, orbit and sky number comes from `geminids.json`, the pair's
+shared data file (the 1 mm and 8 mm grains in the drawing are set in the
+generator),
 written by the kiosk workspace's export from the IMO Meteor Shower Calendar
 2026, the JPL Small-Body Database, and altitudes worked with astropy.
 Nothing on the poster belongs to one year (a test checks this); the kiosk
@@ -23,7 +25,7 @@ black-on-white mark on a white tile; `--logo white` uses the white mark,
 pending Chad's agreement.
 
 Sources: International Meteor Organization, Meteor Shower Calendar 2026;
-NASA JPL Small-Body Database (3200 Phaethon); Hui 2023, AJ,
-doi:10.3847/1538-3881/acae9c; NASA (grain size); Encyclopaedia Britannica
-(glow height); NASA Planetary Fact Sheet (orbits). The streak and grains are
+NASA JPL Small-Body Database (3200 Phaethon); Hui 2023, AJ 165, 94,
+doi:10.3847/1538-3881/acae9c; NASA, Meteors and Meteorites: Facts
+(grain size); NASA Planetary Fact Sheet (orbits). The streak and grains are
 drawings, not photographs.
