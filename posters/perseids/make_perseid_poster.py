@@ -85,24 +85,40 @@ def month_day(text):
     return f"{MONTHS[month]} {day}"
 
 
+def share_words(value):
+    """A share in plain words, rounded as far as an estimate deserves."""
+    if value > 0.5:
+        return "more than half"
+    if value > 0.4:
+        return "nearly half"
+    if value > 0.3:
+        return "about a third"
+    if value > 0.2:
+        return "about a quarter"
+    return "only a few"
+
+
+def peak_dates(dates):
+    """["08-12", "08-13"] -> "August 12 or 13"."""
+    return f"{MONTHS[int(dates[0][:2])]} " + " or ".join(str(int(date[3:])) for date in dates)
+
+
 def copy(data):
     """Every word on the poster; every number from the data file."""
     shower, comet, comparisons, times = data["shower"], data["comet"], data["comparisons"], data["radiantTimes"]
     speed = shower["speedKilometersPerSecond"]
     speed_mph = speed * 3600 / KILOMETERS_PER_MILE
     miss = comet["orbitIntersectionKilometers"]
-    early, late = 21, times["highestDarkHourCentral"]
+    early, late = 22, times["highestDarkHourCentral"]  # 10 pm: the first fully dark hour
     ratio = share(altitude_at(data, late)) / share(altitude_at(data, early))
-    peak = next(row for row in data["seasonDates"]
-                if row["solarLongitude"] == round(shower["maximumSolarLongitude"]))
     full, half = data["moonRuleOfThumb"][:2]
     days = WORDS[round(days_above_half(data))]
     return {
         "title": "The Perseids",
         "question": "Where do the Perseids come from, and when should I look?",
         "intro": (f"Every summer, from {shower['active'][0]} to {shower['active'][1]}, Earth runs "
-                  "through the dust a comet left behind. Around "
-                  f"{month_day(peak['date2027'])} it passes through the thickest part, and the "
+                  "through the dust a comet left behind. On "
+                  f"{peak_dates(data['peakDatesCentral'])} it passes through the thickest part, and the "
                   "summer’s great meteor shower is at its best."),
         "guess_note": "Make your guess before you read the answer.",
         "comet": {
@@ -126,7 +142,7 @@ def copy(data):
             "heading": "2  Five weeks of meteors",
             "guess": "For how long each year can you see Perseids?",
             "answer": (f"About five weeks. For most of that time you see a few an hour. The rate "
-                       f"climbs steeply near {month_day(peak['date2027'])} and stays above half its "
+                       f"climbs steeply to a peak on {peak_dates(data['peakDatesCentral'])} and stays above half its "
                        f"peak for only about {days} days. Older dust has spread far from the comet’s "
                        "path; younger dust lies close to it, in a denser core."),
             "calendar": ("The shower keeps time by the Sun, so the peak’s date can shift by a day "
@@ -144,8 +160,8 @@ def copy(data):
                        f"{times['highestDarkDegrees']:.0f}° up by {clock(late)}, just before dawn. "
                        "The higher the radiant, the more meteors reach the sky above you."),
             "moon": (f"Check the Moon. Its light hides the fainter meteors: a full Moon "
-                     f"{full['moonAltitude']:.0f}° up hides about {1 - full['shareLeft']:.0%} of them, "
-                     f"a half-lit Moon about {1 - half['shareLeft']:.0%}. The best hour is often "
+                     f"{full['moonAltitude']:.0f}° up hides {share_words(1 - full['shareLeft'])} of them, "
+                     f"a half-lit Moon {share_words(1 - half['shareLeft'])}. The best hour is often "
                      "before dawn, after the Moon has set."),
             "where": ("Look anywhere: meteors cross the whole sky. Give your eyes 20 minutes in "
                       "the dark."),
@@ -251,7 +267,7 @@ def draw_night(axes, data):
     axes.fill_between(hours, -5, 95, where=sun > -18, color=LIGHT_INDIGO, alpha=0.22, linewidth=0)
     axes.plot(hours, altitude, color=WHITE, linewidth=3)
     axes.axhline(0, color=LIGHT_INDIGO, linewidth=1.2)
-    for hour in (21, data["radiantTimes"]["highestDarkHourCentral"]):
+    for hour in (22, data["radiantTimes"]["highestDarkHourCentral"]):
         height = altitude_at(data, hour)
         axes.scatter([hour], [height], s=90, color=WHITE, zorder=4)
         axes.text(hour + 0.25, height - 3, f"{clock(hour)}: {height:.0f}°", color=WHITE, fontsize=15, va="top")

@@ -42,7 +42,16 @@ def test_sky_and_moon_answers(data):
     look = poster.copy(data)["look"]
     assert look["answer"].startswith("About three times as many")
     assert "never sets" in look["answer"] and "61° up by 4 am" in look["answer"]
-    assert "full Moon 30° up hides about 57%" in look["moon"]
+    assert "full Moon 30° up hides more than half" in look["moon"]
+    assert "half-lit Moon about a quarter" in look["moon"]
+
+
+def test_peak_date_holds_across_the_yearly_table(data):
+    """The date in the words covers every year in the table, not just one."""
+    text = poster.copy(data)
+    dates = {row["maximumCentral"][5:10] for row in data["yearly"]}
+    assert dates == {"08-12", "08-13"}
+    assert "August 12 or 13" in text["intro"] and "August 12 or 13" in text["season"]["answer"]
 
 
 def test_poster_is_free_of_any_one_year(data):
@@ -60,11 +69,11 @@ def test_no_figure_is_typed_in(data):
     doctored = copying.deepcopy(data)
     doctored["shower"]["speedKilometersPerSecond"] = 61
     doctored["comet"]["diameterKilometers"] = 30.0
-    doctored["moonRuleOfThumb"][0]["shareLeft"] = 0.5
+    doctored["moonRuleOfThumb"][0]["shareLeft"] = 0.75
     words = every_word(poster.copy(doctored))
     assert "61 km per second" in words and "59 km" not in words
     assert "about 30 km" in words
-    assert "hides about 50%" in words
+    assert "hides about a quarter of them" in words
 
 
 def test_preview_ends_inside_the_margins(tmp_path, data):
