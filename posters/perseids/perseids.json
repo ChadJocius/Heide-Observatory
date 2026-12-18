@@ -1,0 +1,4828 @@
+{
+ "about": "Shared data for the Perseid Meteors poster and kiosk (Heide Observatory). Written by PerseidMeteors/scripts/export_perseids.py; do not edit by hand.",
+ "observatory": {
+  "latitude": 42.6205,
+  "longitude": -87.8834,
+  "heightMeters": 200
+ },
+ "shower": {
+  "source": "IMO Meteor Shower Calendar 2027 (IMO INFO(3-26)), Perseids (007 PER), pp. 12-13",
+  "active": [
+   "July 17",
+   "August 24"
+  ],
+  "nodeSolarLongitude": [
+   140.0,
+   140.1
+  ],
+  "maximumSolarLongitude": 140.05,
+  "maximumUTStated2027": [
+   "2027-08-13T08:00",
+   "2027-08-13T10:00"
+  ],
+  "zhr": 110,
+  "zhr2027Range": [
+   110,
+   120
+  ],
+  "radiantRightAscension": 48,
+  "radiantDeclination": 58,
+  "speedKilometersPerSecond": 59,
+  "populationIndex": 2.2,
+  "parent": "109P/Swift-Tuttle",
+  "parentPeriodYears": 130
+ },
+ "profile": {
+  "source": "Jenniskens 1994, A&A 287, 990, sect. 4.1 (two-exponential fit)",
+  "mainSlope": 0.35,
+  "mainZHR": 70,
+  "backgroundSlopeRising": 0.05,
+  "backgroundSlopeFalling": 0.092,
+  "backgroundZHR": 23
+ },
+ "sky": {
+  "source": "Krisciunas and Schaefer 1991; Crumey 2014",
+  "extinction": 0.25,
+  "darkZenithV": 21.587,
+  "note": "extinction 0.25 mag per air mass assumed for a low-lying Midwest site (K&S give 0.172 for Mauna Kea and discuss 0.30); dark zenith sky 21.587 mag/arcsec2, K&S's nominal value, so 'dark sky' means a dark site, not the observatory's own sky"
+ },
+ "comet": {
+  "source": "JPL Small-Body Database, 109P/Swift-Tuttle, read 2026-12-18",
+  "name": "109P/Swift-Tuttle",
+  "diameterKilometers": 26.0,
+  "diameterSource": "Lamy et al. 2004, Comets II, via JPL",
+  "periodYears": 133.3,
+  "perihelionAU": 0.96,
+  "aphelionAU": 51.2,
+  "eccentricity": 0.963,
+  "inclinationDegrees": 113.0,
+  "ascendingNodeDegrees": 139.0,
+  "argumentOfPerihelionDegrees": 153.0,
+  "lastPerihelion": "1992-12-12",
+  "nextPerihelionYearDerived": 2126,
+  "orbitIntersectionAU": 0.000892,
+  "orbitIntersectionKilometers": 133000.0,
+  "discovered": "Discovered 1862-07-16 by Swift, Lewis at Marathon, New York"
+ },
+ "comparisons": {
+  "planetDistancesAU": {
+   "Mercury": 0.39,
+   "Venus": 0.72,
+   "Earth": 1.0,
+   "Mars": 1.52,
+   "Jupiter": 5.2,
+   "Saturn": 9.57,
+   "Uranus": 19.16,
+   "Neptune": 30.18,
+   "Pluto": 39.48
+  },
+  "moonDistanceKilometers": 384000.0,
+  "distanceSource": "NASA NSSDCA Planetary Fact Sheet, read 2026-12-18 (mean distances)",
+  "geminidSpeedKilometersPerSecond": 35,
+  "geminidSpeedSource": "IMO Meteor Shower Calendar 2027, Table 5, p. 25"
+ },
+ "radiantNight": [
+  {
+   "hourCentral": 19.0,
+   "radiantAltitude": 10.8,
+   "sunAltitude": 9.33,
+   "shareOfZenithRate": 0.187
+  },
+  {
+   "hourCentral": 19.167,
+   "radiantAltitude": 10.91,
+   "sunAltitude": 7.53,
+   "shareOfZenithRate": 0.189
+  },
+  {
+   "hourCentral": 19.333,
+   "radiantAltitude": 11.05,
+   "sunAltitude": 5.75,
+   "shareOfZenithRate": 0.192
+  },
+  {
+   "hourCentral": 19.5,
+   "radiantAltitude": 11.24,
+   "sunAltitude": 3.97,
+   "shareOfZenithRate": 0.195
+  },
+  {
+   "hourCentral": 19.667,
+   "radiantAltitude": 11.48,
+   "sunAltitude": 2.22,
+   "shareOfZenithRate": 0.199
+  },
+  {
+   "hourCentral": 19.833,
+   "radiantAltitude": 11.75,
+   "sunAltitude": 0.48,
+   "shareOfZenithRate": 0.204
+  },
+  {
+   "hourCentral": 20.0,
+   "radiantAltitude": 12.07,
+   "sunAltitude": -1.25,
+   "shareOfZenithRate": 0.209
+  },
+  {
+   "hourCentral": 20.167,
+   "radiantAltitude": 12.43,
+   "sunAltitude": -2.95,
+   "shareOfZenithRate": 0.215
+  },
+  {
+   "hourCentral": 20.333,
+   "radiantAltitude": 12.83,
+   "sunAltitude": -4.63,
+   "shareOfZenithRate": 0.222
+  },
+  {
+   "hourCentral": 20.5,
+   "radiantAltitude": 13.27,
+   "sunAltitude": -6.29,
+   "shareOfZenithRate": 0.229
+  },
+  {
+   "hourCentral": 20.667,
+   "radiantAltitude": 13.75,
+   "sunAltitude": -7.92,
+   "shareOfZenithRate": 0.238
+  },
+  {
+   "hourCentral": 20.833,
+   "radiantAltitude": 14.27,
+   "sunAltitude": -9.52,
+   "shareOfZenithRate": 0.246
+  },
+  {
+   "hourCentral": 21.0,
+   "radiantAltitude": 14.82,
+   "sunAltitude": -11.1,
+   "shareOfZenithRate": 0.256
+  },
+  {
+   "hourCentral": 21.167,
+   "radiantAltitude": 15.42,
+   "sunAltitude": -12.64,
+   "shareOfZenithRate": 0.266
+  },
+  {
+   "hourCentral": 21.333,
+   "radiantAltitude": 16.05,
+   "sunAltitude": -14.14,
+   "shareOfZenithRate": 0.276
+  },
+  {
+   "hourCentral": 21.5,
+   "radiantAltitude": 16.72,
+   "sunAltitude": -15.61,
+   "shareOfZenithRate": 0.288
+  },
+  {
+   "hourCentral": 21.667,
+   "radiantAltitude": 17.42,
+   "sunAltitude": -17.04,
+   "shareOfZenithRate": 0.299
+  },
+  {
+   "hourCentral": 21.833,
+   "radiantAltitude": 18.16,
+   "sunAltitude": -18.43,
+   "shareOfZenithRate": 0.312
+  },
+  {
+   "hourCentral": 22.0,
+   "radiantAltitude": 18.93,
+   "sunAltitude": -19.77,
+   "shareOfZenithRate": 0.324
+  },
+  {
+   "hourCentral": 22.167,
+   "radiantAltitude": 19.74,
+   "sunAltitude": -21.07,
+   "shareOfZenithRate": 0.338
+  },
+  {
+   "hourCentral": 22.333,
+   "radiantAltitude": 20.57,
+   "sunAltitude": -22.31,
+   "shareOfZenithRate": 0.351
+  },
+  {
+   "hourCentral": 22.5,
+   "radiantAltitude": 21.44,
+   "sunAltitude": -23.5,
+   "shareOfZenithRate": 0.366
+  },
+  {
+   "hourCentral": 22.667,
+   "radiantAltitude": 22.34,
+   "sunAltitude": -24.63,
+   "shareOfZenithRate": 0.38
+  },
+  {
+   "hourCentral": 22.833,
+   "radiantAltitude": 23.27,
+   "sunAltitude": -25.69,
+   "shareOfZenithRate": 0.395
+  },
+  {
+   "hourCentral": 23.0,
+   "radiantAltitude": 24.22,
+   "sunAltitude": -26.7,
+   "shareOfZenithRate": 0.41
+  },
+  {
+   "hourCentral": 23.167,
+   "radiantAltitude": 25.2,
+   "sunAltitude": -27.64,
+   "shareOfZenithRate": 0.426
+  },
+  {
+   "hourCentral": 23.333,
+   "radiantAltitude": 26.21,
+   "sunAltitude": -28.5,
+   "shareOfZenithRate": 0.442
+  },
+  {
+   "hourCentral": 23.5,
+   "radiantAltitude": 27.24,
+   "sunAltitude": -29.29,
+   "shareOfZenithRate": 0.458
+  },
+  {
+   "hourCentral": 23.667,
+   "radiantAltitude": 28.3,
+   "sunAltitude": -30.01,
+   "shareOfZenithRate": 0.474
+  },
+  {
+   "hourCentral": 23.833,
+   "radiantAltitude": 29.38,
+   "sunAltitude": -30.64,
+   "shareOfZenithRate": 0.491
+  },
+  {
+   "hourCentral": 24.0,
+   "radiantAltitude": 30.48,
+   "sunAltitude": -31.2,
+   "shareOfZenithRate": 0.507
+  },
+  {
+   "hourCentral": 24.167,
+   "radiantAltitude": 31.61,
+   "sunAltitude": -31.66,
+   "shareOfZenithRate": 0.524
+  },
+  {
+   "hourCentral": 24.333,
+   "radiantAltitude": 32.75,
+   "sunAltitude": -32.04,
+   "shareOfZenithRate": 0.541
+  },
+  {
+   "hourCentral": 24.5,
+   "radiantAltitude": 33.92,
+   "sunAltitude": -32.33,
+   "shareOfZenithRate": 0.558
+  },
+  {
+   "hourCentral": 24.667,
+   "radiantAltitude": 35.1,
+   "sunAltitude": -32.53,
+   "shareOfZenithRate": 0.575
+  },
+  {
+   "hourCentral": 24.833,
+   "radiantAltitude": 36.3,
+   "sunAltitude": -32.64,
+   "shareOfZenithRate": 0.592
+  },
+  {
+   "hourCentral": 25.0,
+   "radiantAltitude": 37.52,
+   "sunAltitude": -32.66,
+   "shareOfZenithRate": 0.609
+  },
+  {
+   "hourCentral": 25.167,
+   "radiantAltitude": 38.75,
+   "sunAltitude": -32.58,
+   "shareOfZenithRate": 0.626
+  },
+  {
+   "hourCentral": 25.333,
+   "radiantAltitude": 39.99,
+   "sunAltitude": -32.41,
+   "shareOfZenithRate": 0.643
+  },
+  {
+   "hourCentral": 25.5,
+   "radiantAltitude": 41.25,
+   "sunAltitude": -32.15,
+   "shareOfZenithRate": 0.659
+  },
+  {
+   "hourCentral": 25.667,
+   "radiantAltitude": 42.52,
+   "sunAltitude": -31.8,
+   "shareOfZenithRate": 0.676
+  },
+  {
+   "hourCentral": 25.833,
+   "radiantAltitude": 43.81,
+   "sunAltitude": -31.37,
+   "shareOfZenithRate": 0.692
+  },
+  {
+   "hourCentral": 26.0,
+   "radiantAltitude": 45.1,
+   "sunAltitude": -30.85,
+   "shareOfZenithRate": 0.708
+  },
+  {
+   "hourCentral": 26.167,
+   "radiantAltitude": 46.4,
+   "sunAltitude": -30.24,
+   "shareOfZenithRate": 0.724
+  },
+  {
+   "hourCentral": 26.333,
+   "radiantAltitude": 47.71,
+   "sunAltitude": -29.55,
+   "shareOfZenithRate": 0.74
+  },
+  {
+   "hourCentral": 26.5,
+   "radiantAltitude": 49.02,
+   "sunAltitude": -28.79,
+   "shareOfZenithRate": 0.755
+  },
+  {
+   "hourCentral": 26.667,
+   "radiantAltitude": 50.34,
+   "sunAltitude": -27.95,
+   "shareOfZenithRate": 0.77
+  },
+  {
+   "hourCentral": 26.833,
+   "radiantAltitude": 51.67,
+   "sunAltitude": -27.03,
+   "shareOfZenithRate": 0.784
+  },
+  {
+   "hourCentral": 27.0,
+   "radiantAltitude": 52.99,
+   "sunAltitude": -26.05,
+   "shareOfZenithRate": 0.799
+  },
+  {
+   "hourCentral": 27.167,
+   "radiantAltitude": 54.32,
+   "sunAltitude": -25.0,
+   "shareOfZenithRate": 0.812
+  },
+  {
+   "hourCentral": 27.333,
+   "radiantAltitude": 55.64,
+   "sunAltitude": -23.9,
+   "shareOfZenithRate": 0.825
+  },
+  {
+   "hourCentral": 27.5,
+   "radiantAltitude": 56.96,
+   "sunAltitude": -22.73,
+   "shareOfZenithRate": 0.838
+  },
+  {
+   "hourCentral": 27.667,
+   "radiantAltitude": 58.27,
+   "sunAltitude": -21.5,
+   "shareOfZenithRate": 0.851
+  },
+  {
+   "hourCentral": 27.833,
+   "radiantAltitude": 59.57,
+   "sunAltitude": -20.23,
+   "shareOfZenithRate": 0.862
+  },
+  {
+   "hourCentral": 28.0,
+   "radiantAltitude": 60.86,
+   "sunAltitude": -18.9,
+   "shareOfZenithRate": 0.873
+  },
+  {
+   "hourCentral": 28.167,
+   "radiantAltitude": 62.13,
+   "sunAltitude": -17.53,
+   "shareOfZenithRate": 0.884
+  },
+  {
+   "hourCentral": 28.333,
+   "radiantAltitude": 63.39,
+   "sunAltitude": -16.12,
+   "shareOfZenithRate": 0.894
+  },
+  {
+   "hourCentral": 28.5,
+   "radiantAltitude": 64.62,
+   "sunAltitude": -14.66,
+   "shareOfZenithRate": 0.903
+  },
+  {
+   "hourCentral": 28.667,
+   "radiantAltitude": 65.82,
+   "sunAltitude": -13.17,
+   "shareOfZenithRate": 0.912
+  },
+  {
+   "hourCentral": 28.833,
+   "radiantAltitude": 66.98,
+   "sunAltitude": -11.64,
+   "shareOfZenithRate": 0.92
+  },
+  {
+   "hourCentral": 29.0,
+   "radiantAltitude": 68.1,
+   "sunAltitude": -10.08,
+   "shareOfZenithRate": 0.928
+  },
+  {
+   "hourCentral": 29.167,
+   "radiantAltitude": 69.17,
+   "sunAltitude": -8.48,
+   "shareOfZenithRate": 0.935
+  },
+  {
+   "hourCentral": 29.333,
+   "radiantAltitude": 70.18,
+   "sunAltitude": -6.86,
+   "shareOfZenithRate": 0.941
+  },
+  {
+   "hourCentral": 29.5,
+   "radiantAltitude": 71.11,
+   "sunAltitude": -5.22,
+   "shareOfZenithRate": 0.946
+  },
+  {
+   "hourCentral": 29.667,
+   "radiantAltitude": 71.96,
+   "sunAltitude": -3.54,
+   "shareOfZenithRate": 0.951
+  },
+  {
+   "hourCentral": 29.833,
+   "radiantAltitude": 72.72,
+   "sunAltitude": -1.85,
+   "shareOfZenithRate": 0.955
+  },
+  {
+   "hourCentral": 30.0,
+   "radiantAltitude": 73.35,
+   "sunAltitude": -0.13,
+   "shareOfZenithRate": 0.958
+  },
+  {
+   "hourCentral": 30.167,
+   "radiantAltitude": 73.86,
+   "sunAltitude": 1.6,
+   "shareOfZenithRate": 0.961
+  },
+  {
+   "hourCentral": 30.333,
+   "radiantAltitude": 74.24,
+   "sunAltitude": 3.35,
+   "shareOfZenithRate": 0.962
+  },
+  {
+   "hourCentral": 30.5,
+   "radiantAltitude": 74.46,
+   "sunAltitude": 5.12,
+   "shareOfZenithRate": 0.963
+  },
+  {
+   "hourCentral": 30.667,
+   "radiantAltitude": 74.52,
+   "sunAltitude": 6.9,
+   "shareOfZenithRate": 0.964
+  },
+  {
+   "hourCentral": 30.833,
+   "radiantAltitude": 74.42,
+   "sunAltitude": 8.69,
+   "shareOfZenithRate": 0.963
+  },
+  {
+   "hourCentral": 31.0,
+   "radiantAltitude": 74.17,
+   "sunAltitude": 10.49,
+   "shareOfZenithRate": 0.962
+  }
+ ],
+ "moonRuleOfThumb": [
+  {
+   "moon": "full",
+   "phaseAngle": 0.0,
+   "moonAltitude": 30.0,
+   "limitLossMagnitudes": 1.06,
+   "shareLeft": 0.43
+  },
+  {
+   "moon": "half",
+   "phaseAngle": 90.0,
+   "moonAltitude": 30.0,
+   "limitLossMagnitudes": 0.39,
+   "shareLeft": 0.73
+  },
+  {
+   "moon": "crescent",
+   "phaseAngle": 135.0,
+   "moonAltitude": 30.0,
+   "limitLossMagnitudes": 0.08,
+   "shareLeft": 0.94
+  }
+ ],
+ "seasonDates": [
+  {
+   "solarLongitude": 115,
+   "date2027": "07-18"
+  },
+  {
+   "solarLongitude": 116,
+   "date2027": "07-19"
+  },
+  {
+   "solarLongitude": 117,
+   "date2027": "07-20"
+  },
+  {
+   "solarLongitude": 118,
+   "date2027": "07-21"
+  },
+  {
+   "solarLongitude": 119,
+   "date2027": "07-22"
+  },
+  {
+   "solarLongitude": 120,
+   "date2027": "07-23"
+  },
+  {
+   "solarLongitude": 121,
+   "date2027": "07-24"
+  },
+  {
+   "solarLongitude": 122,
+   "date2027": "07-25"
+  },
+  {
+   "solarLongitude": 123,
+   "date2027": "07-26"
+  },
+  {
+   "solarLongitude": 124,
+   "date2027": "07-27"
+  },
+  {
+   "solarLongitude": 125,
+   "date2027": "07-28"
+  },
+  {
+   "solarLongitude": 126,
+   "date2027": "07-29"
+  },
+  {
+   "solarLongitude": 127,
+   "date2027": "07-30"
+  },
+  {
+   "solarLongitude": 128,
+   "date2027": "07-31"
+  },
+  {
+   "solarLongitude": 129,
+   "date2027": "08-01"
+  },
+  {
+   "solarLongitude": 130,
+   "date2027": "08-02"
+  },
+  {
+   "solarLongitude": 131,
+   "date2027": "08-03"
+  },
+  {
+   "solarLongitude": 132,
+   "date2027": "08-04"
+  },
+  {
+   "solarLongitude": 133,
+   "date2027": "08-05"
+  },
+  {
+   "solarLongitude": 134,
+   "date2027": "08-06"
+  },
+  {
+   "solarLongitude": 135,
+   "date2027": "08-08"
+  },
+  {
+   "solarLongitude": 136,
+   "date2027": "08-09"
+  },
+  {
+   "solarLongitude": 137,
+   "date2027": "08-10"
+  },
+  {
+   "solarLongitude": 138,
+   "date2027": "08-11"
+  },
+  {
+   "solarLongitude": 139,
+   "date2027": "08-12"
+  },
+  {
+   "solarLongitude": 140,
+   "date2027": "08-13"
+  },
+  {
+   "solarLongitude": 141,
+   "date2027": "08-14"
+  },
+  {
+   "solarLongitude": 142,
+   "date2027": "08-15"
+  },
+  {
+   "solarLongitude": 143,
+   "date2027": "08-16"
+  },
+  {
+   "solarLongitude": 144,
+   "date2027": "08-17"
+  },
+  {
+   "solarLongitude": 145,
+   "date2027": "08-18"
+  },
+  {
+   "solarLongitude": 146,
+   "date2027": "08-19"
+  },
+  {
+   "solarLongitude": 147,
+   "date2027": "08-20"
+  },
+  {
+   "solarLongitude": 148,
+   "date2027": "08-21"
+  },
+  {
+   "solarLongitude": 149,
+   "date2027": "08-22"
+  },
+  {
+   "solarLongitude": 150,
+   "date2027": "08-23"
+  },
+  {
+   "solarLongitude": 151,
+   "date2027": "08-24"
+  }
+ ],
+ "zhrBySolarLongitude": [
+  {
+   "solarLongitude": 114.0,
+   "zhr": 1.36
+  },
+  {
+   "solarLongitude": 114.25,
+   "zhr": 1.4
+  },
+  {
+   "solarLongitude": 114.5,
+   "zhr": 1.44
+  },
+  {
+   "solarLongitude": 114.75,
+   "zhr": 1.48
+  },
+  {
+   "solarLongitude": 115.0,
+   "zhr": 1.52
+  },
+  {
+   "solarLongitude": 115.25,
+   "zhr": 1.57
+  },
+  {
+   "solarLongitude": 115.5,
+   "zhr": 1.61
+  },
+  {
+   "solarLongitude": 115.75,
+   "zhr": 1.66
+  },
+  {
+   "solarLongitude": 116.0,
+   "zhr": 1.71
+  },
+  {
+   "solarLongitude": 116.25,
+   "zhr": 1.76
+  },
+  {
+   "solarLongitude": 116.5,
+   "zhr": 1.81
+  },
+  {
+   "solarLongitude": 116.75,
+   "zhr": 1.86
+  },
+  {
+   "solarLongitude": 117.0,
+   "zhr": 1.91
+  },
+  {
+   "solarLongitude": 117.25,
+   "zhr": 1.97
+  },
+  {
+   "solarLongitude": 117.5,
+   "zhr": 2.03
+  },
+  {
+   "solarLongitude": 117.75,
+   "zhr": 2.09
+  },
+  {
+   "solarLongitude": 118.0,
+   "zhr": 2.15
+  },
+  {
+   "solarLongitude": 118.25,
+   "zhr": 2.21
+  },
+  {
+   "solarLongitude": 118.5,
+   "zhr": 2.28
+  },
+  {
+   "solarLongitude": 118.75,
+   "zhr": 2.34
+  },
+  {
+   "solarLongitude": 119.0,
+   "zhr": 2.41
+  },
+  {
+   "solarLongitude": 119.25,
+   "zhr": 2.48
+  },
+  {
+   "solarLongitude": 119.5,
+   "zhr": 2.55
+  },
+  {
+   "solarLongitude": 119.75,
+   "zhr": 2.63
+  },
+  {
+   "solarLongitude": 120.0,
+   "zhr": 2.7
+  },
+  {
+   "solarLongitude": 120.25,
+   "zhr": 2.78
+  },
+  {
+   "solarLongitude": 120.5,
+   "zhr": 2.87
+  },
+  {
+   "solarLongitude": 120.75,
+   "zhr": 2.95
+  },
+  {
+   "solarLongitude": 121.0,
+   "zhr": 3.03
+  },
+  {
+   "solarLongitude": 121.25,
+   "zhr": 3.12
+  },
+  {
+   "solarLongitude": 121.5,
+   "zhr": 3.21
+  },
+  {
+   "solarLongitude": 121.75,
+   "zhr": 3.31
+  },
+  {
+   "solarLongitude": 122.0,
+   "zhr": 3.41
+  },
+  {
+   "solarLongitude": 122.25,
+   "zhr": 3.5
+  },
+  {
+   "solarLongitude": 122.5,
+   "zhr": 3.61
+  },
+  {
+   "solarLongitude": 122.75,
+   "zhr": 3.71
+  },
+  {
+   "solarLongitude": 123.0,
+   "zhr": 3.82
+  },
+  {
+   "solarLongitude": 123.25,
+   "zhr": 3.93
+  },
+  {
+   "solarLongitude": 123.5,
+   "zhr": 4.05
+  },
+  {
+   "solarLongitude": 123.75,
+   "zhr": 4.17
+  },
+  {
+   "solarLongitude": 124.0,
+   "zhr": 4.29
+  },
+  {
+   "solarLongitude": 124.25,
+   "zhr": 4.41
+  },
+  {
+   "solarLongitude": 124.5,
+   "zhr": 4.54
+  },
+  {
+   "solarLongitude": 124.75,
+   "zhr": 4.67
+  },
+  {
+   "solarLongitude": 125.0,
+   "zhr": 4.81
+  },
+  {
+   "solarLongitude": 125.25,
+   "zhr": 4.95
+  },
+  {
+   "solarLongitude": 125.5,
+   "zhr": 5.1
+  },
+  {
+   "solarLongitude": 125.75,
+   "zhr": 5.24
+  },
+  {
+   "solarLongitude": 126.0,
+   "zhr": 5.4
+  },
+  {
+   "solarLongitude": 126.25,
+   "zhr": 5.56
+  },
+  {
+   "solarLongitude": 126.5,
+   "zhr": 5.72
+  },
+  {
+   "solarLongitude": 126.75,
+   "zhr": 5.89
+  },
+  {
+   "solarLongitude": 127.0,
+   "zhr": 6.06
+  },
+  {
+   "solarLongitude": 127.25,
+   "zhr": 6.23
+  },
+  {
+   "solarLongitude": 127.5,
+   "zhr": 6.42
+  },
+  {
+   "solarLongitude": 127.75,
+   "zhr": 6.61
+  },
+  {
+   "solarLongitude": 128.0,
+   "zhr": 6.8
+  },
+  {
+   "solarLongitude": 128.25,
+   "zhr": 7.0
+  },
+  {
+   "solarLongitude": 128.5,
+   "zhr": 7.2
+  },
+  {
+   "solarLongitude": 128.75,
+   "zhr": 7.42
+  },
+  {
+   "solarLongitude": 129.0,
+   "zhr": 7.63
+  },
+  {
+   "solarLongitude": 129.25,
+   "zhr": 7.86
+  },
+  {
+   "solarLongitude": 129.5,
+   "zhr": 8.09
+  },
+  {
+   "solarLongitude": 129.75,
+   "zhr": 8.33
+  },
+  {
+   "solarLongitude": 130.0,
+   "zhr": 8.58
+  },
+  {
+   "solarLongitude": 130.25,
+   "zhr": 8.83
+  },
+  {
+   "solarLongitude": 130.5,
+   "zhr": 9.1
+  },
+  {
+   "solarLongitude": 130.75,
+   "zhr": 9.37
+  },
+  {
+   "solarLongitude": 131.0,
+   "zhr": 9.65
+  },
+  {
+   "solarLongitude": 131.25,
+   "zhr": 9.95
+  },
+  {
+   "solarLongitude": 131.5,
+   "zhr": 10.25
+  },
+  {
+   "solarLongitude": 131.75,
+   "zhr": 10.57
+  },
+  {
+   "solarLongitude": 132.0,
+   "zhr": 10.89
+  },
+  {
+   "solarLongitude": 132.25,
+   "zhr": 11.24
+  },
+  {
+   "solarLongitude": 132.5,
+   "zhr": 11.59
+  },
+  {
+   "solarLongitude": 132.75,
+   "zhr": 11.97
+  },
+  {
+   "solarLongitude": 133.0,
+   "zhr": 12.36
+  },
+  {
+   "solarLongitude": 133.25,
+   "zhr": 12.78
+  },
+  {
+   "solarLongitude": 133.5,
+   "zhr": 13.22
+  },
+  {
+   "solarLongitude": 133.75,
+   "zhr": 13.69
+  },
+  {
+   "solarLongitude": 134.0,
+   "zhr": 14.19
+  },
+  {
+   "solarLongitude": 134.25,
+   "zhr": 14.72
+  },
+  {
+   "solarLongitude": 134.5,
+   "zhr": 15.3
+  },
+  {
+   "solarLongitude": 134.75,
+   "zhr": 15.93
+  },
+  {
+   "solarLongitude": 135.0,
+   "zhr": 16.62
+  },
+  {
+   "solarLongitude": 135.25,
+   "zhr": 17.38
+  },
+  {
+   "solarLongitude": 135.5,
+   "zhr": 18.23
+  },
+  {
+   "solarLongitude": 135.75,
+   "zhr": 19.17
+  },
+  {
+   "solarLongitude": 136.0,
+   "zhr": 20.23
+  },
+  {
+   "solarLongitude": 136.25,
+   "zhr": 21.44
+  },
+  {
+   "solarLongitude": 136.5,
+   "zhr": 22.81
+  },
+  {
+   "solarLongitude": 136.75,
+   "zhr": 24.4
+  },
+  {
+   "solarLongitude": 137.0,
+   "zhr": 26.24
+  },
+  {
+   "solarLongitude": 137.25,
+   "zhr": 28.38
+  },
+  {
+   "solarLongitude": 137.5,
+   "zhr": 30.89
+  },
+  {
+   "solarLongitude": 137.75,
+   "zhr": 33.85
+  },
+  {
+   "solarLongitude": 138.0,
+   "zhr": 37.35
+  },
+  {
+   "solarLongitude": 138.25,
+   "zhr": 41.52
+  },
+  {
+   "solarLongitude": 138.5,
+   "zhr": 46.5
+  },
+  {
+   "solarLongitude": 138.75,
+   "zhr": 52.46
+  },
+  {
+   "solarLongitude": 139.0,
+   "zhr": 59.63
+  },
+  {
+   "solarLongitude": 139.25,
+   "zhr": 68.26
+  },
+  {
+   "solarLongitude": 139.5,
+   "zhr": 78.69
+  },
+  {
+   "solarLongitude": 139.75,
+   "zhr": 91.29
+  },
+  {
+   "solarLongitude": 140.0,
+   "zhr": 106.57
+  },
+  {
+   "solarLongitude": 140.25,
+   "zhr": 96.55
+  },
+  {
+   "solarLongitude": 140.5,
+   "zhr": 82.34
+  },
+  {
+   "solarLongitude": 140.75,
+   "zhr": 70.55
+  },
+  {
+   "solarLongitude": 141.0,
+   "zhr": 60.75
+  },
+  {
+   "solarLongitude": 141.25,
+   "zhr": 52.58
+  },
+  {
+   "solarLongitude": 141.5,
+   "zhr": 45.74
+  },
+  {
+   "solarLongitude": 141.75,
+   "zhr": 40.02
+  },
+  {
+   "solarLongitude": 142.0,
+   "zhr": 35.2
+  },
+  {
+   "solarLongitude": 142.25,
+   "zhr": 31.13
+  },
+  {
+   "solarLongitude": 142.5,
+   "zhr": 27.68
+  },
+  {
+   "solarLongitude": 142.75,
+   "zhr": 24.75
+  },
+  {
+   "solarLongitude": 143.0,
+   "zhr": 22.25
+  },
+  {
+   "solarLongitude": 143.25,
+   "zhr": 20.09
+  },
+  {
+   "solarLongitude": 143.5,
+   "zhr": 18.23
+  },
+  {
+   "solarLongitude": 143.75,
+   "zhr": 16.62
+  },
+  {
+   "solarLongitude": 144.0,
+   "zhr": 15.21
+  },
+  {
+   "solarLongitude": 144.25,
+   "zhr": 13.98
+  },
+  {
+   "solarLongitude": 144.5,
+   "zhr": 12.89
+  },
+  {
+   "solarLongitude": 144.75,
+   "zhr": 11.93
+  },
+  {
+   "solarLongitude": 145.0,
+   "zhr": 11.07
+  },
+  {
+   "solarLongitude": 145.25,
+   "zhr": 10.29
+  },
+  {
+   "solarLongitude": 145.5,
+   "zhr": 9.6
+  },
+  {
+   "solarLongitude": 145.75,
+   "zhr": 8.97
+  },
+  {
+   "solarLongitude": 146.0,
+   "zhr": 8.4
+  },
+  {
+   "solarLongitude": 146.25,
+   "zhr": 7.88
+  },
+  {
+   "solarLongitude": 146.5,
+   "zhr": 7.4
+  },
+  {
+   "solarLongitude": 146.75,
+   "zhr": 6.95
+  },
+  {
+   "solarLongitude": 147.0,
+   "zhr": 6.55
+  },
+  {
+   "solarLongitude": 147.25,
+   "zhr": 6.17
+  },
+  {
+   "solarLongitude": 147.5,
+   "zhr": 5.82
+  },
+  {
+   "solarLongitude": 147.75,
+   "zhr": 5.49
+  },
+  {
+   "solarLongitude": 148.0,
+   "zhr": 5.19
+  },
+  {
+   "solarLongitude": 148.25,
+   "zhr": 4.9
+  },
+  {
+   "solarLongitude": 148.5,
+   "zhr": 4.63
+  },
+  {
+   "solarLongitude": 148.75,
+   "zhr": 4.38
+  },
+  {
+   "solarLongitude": 149.0,
+   "zhr": 4.15
+  },
+  {
+   "solarLongitude": 149.25,
+   "zhr": 3.92
+  },
+  {
+   "solarLongitude": 149.5,
+   "zhr": 3.72
+  },
+  {
+   "solarLongitude": 149.75,
+   "zhr": 3.52
+  },
+  {
+   "solarLongitude": 150.0,
+   "zhr": 3.33
+  },
+  {
+   "solarLongitude": 150.25,
+   "zhr": 3.16
+  },
+  {
+   "solarLongitude": 150.5,
+   "zhr": 2.99
+  },
+  {
+   "solarLongitude": 150.75,
+   "zhr": 2.83
+  },
+  {
+   "solarLongitude": 151.0,
+   "zhr": 2.69
+  },
+  {
+   "solarLongitude": 151.25,
+   "zhr": 2.55
+  },
+  {
+   "solarLongitude": 151.5,
+   "zhr": 2.41
+  },
+  {
+   "solarLongitude": 151.75,
+   "zhr": 2.29
+  },
+  {
+   "solarLongitude": 152.0,
+   "zhr": 2.17
+  }
+ ],
+ "yearly": [
+  {
+   "year": 2027,
+   "maximumUT": "2027-08-13T09:35",
+   "maximumCentral": "2027-08-13T04:35",
+   "bestNight": "2027-08-12",
+   "moonFractionAtMidnight": 0.86,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": null,
+   "moonSetHourCentral": 26.17,
+   "darkHoursWithoutMoon": 2.0,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 95,
+   "bestSeenNoMoon": 95,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.3,
+     "radiantAltitude": 10.8,
+     "moonUp": true,
+     "zhr": 86.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.7,
+     "radiantAltitude": 11.1,
+     "moonUp": true,
+     "zhr": 87.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.2,
+     "radiantAltitude": 11.5,
+     "moonUp": true,
+     "zhr": 88.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.2,
+     "radiantAltitude": 12.1,
+     "moonUp": true,
+     "zhr": 89.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": true,
+     "zhr": 89.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.7,
+     "moonUp": true,
+     "zhr": 90.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.1,
+     "radiantAltitude": 14.8,
+     "moonUp": true,
+     "zhr": 91.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.1,
+     "radiantAltitude": 16.1,
+     "moonUp": true,
+     "zhr": 91.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.0,
+     "radiantAltitude": 17.4,
+     "moonUp": true,
+     "zhr": 92.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.8,
+     "radiantAltitude": 18.9,
+     "moonUp": true,
+     "zhr": 93.4,
+     "seenWithMoon": 18.0,
+     "seenNoMoon": 30.3
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.3,
+     "radiantAltitude": 20.6,
+     "moonUp": true,
+     "zhr": 94.1,
+     "seenWithMoon": 19.7,
+     "seenNoMoon": 33.1
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.3,
+     "moonUp": true,
+     "zhr": 94.9,
+     "seenWithMoon": 21.6,
+     "seenNoMoon": 36.1
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.7,
+     "radiantAltitude": 24.2,
+     "moonUp": true,
+     "zhr": 95.7,
+     "seenWithMoon": 23.6,
+     "seenNoMoon": 39.3
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.5,
+     "radiantAltitude": 26.2,
+     "moonUp": true,
+     "zhr": 96.5,
+     "seenWithMoon": 25.9,
+     "seenNoMoon": 42.6
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.0,
+     "radiantAltitude": 28.3,
+     "moonUp": true,
+     "zhr": 97.3,
+     "seenWithMoon": 28.3,
+     "seenNoMoon": 46.1
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.2,
+     "radiantAltitude": 30.5,
+     "moonUp": true,
+     "zhr": 98.1,
+     "seenWithMoon": 31.0,
+     "seenNoMoon": 49.8
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 32.8,
+     "moonUp": true,
+     "zhr": 98.9,
+     "seenWithMoon": 33.9,
+     "seenNoMoon": 53.5
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 35.1,
+     "moonUp": true,
+     "zhr": 99.7,
+     "seenWithMoon": 37.0,
+     "seenNoMoon": 57.3
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 37.5,
+     "moonUp": true,
+     "zhr": 100.5,
+     "seenWithMoon": 40.4,
+     "seenNoMoon": 61.2
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.4,
+     "radiantAltitude": 40.0,
+     "moonUp": true,
+     "zhr": 101.4,
+     "seenWithMoon": 43.9,
+     "seenNoMoon": 65.2
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.8,
+     "radiantAltitude": 42.5,
+     "moonUp": true,
+     "zhr": 102.2,
+     "seenWithMoon": 47.4,
+     "seenNoMoon": 69.1
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.8,
+     "radiantAltitude": 45.1,
+     "moonUp": true,
+     "zhr": 103.1,
+     "seenWithMoon": 50.4,
+     "seenNoMoon": 73.0
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.6,
+     "radiantAltitude": 47.7,
+     "moonUp": false,
+     "zhr": 103.9,
+     "seenWithMoon": 76.9,
+     "seenNoMoon": 76.9
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -27.9,
+     "radiantAltitude": 50.3,
+     "moonUp": false,
+     "zhr": 104.8,
+     "seenWithMoon": 80.7,
+     "seenNoMoon": 80.7
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.1,
+     "radiantAltitude": 53.0,
+     "moonUp": false,
+     "zhr": 105.7,
+     "seenWithMoon": 84.4,
+     "seenNoMoon": 84.4
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.9,
+     "radiantAltitude": 55.6,
+     "moonUp": false,
+     "zhr": 106.6,
+     "seenWithMoon": 88.0,
+     "seenNoMoon": 88.0
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.5,
+     "radiantAltitude": 58.3,
+     "moonUp": false,
+     "zhr": 107.5,
+     "seenWithMoon": 91.4,
+     "seenNoMoon": 91.4
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.9,
+     "radiantAltitude": 60.9,
+     "moonUp": false,
+     "zhr": 108.4,
+     "seenWithMoon": 94.7,
+     "seenNoMoon": 94.7
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.4,
+     "moonUp": false,
+     "zhr": 109.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.2,
+     "radiantAltitude": 65.8,
+     "moonUp": false,
+     "zhr": 109.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.1,
+     "radiantAltitude": 68.1,
+     "moonUp": false,
+     "zhr": 108.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.9,
+     "radiantAltitude": 70.2,
+     "moonUp": false,
+     "zhr": 107.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.5,
+     "radiantAltitude": 72.0,
+     "moonUp": false,
+     "zhr": 106.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.1,
+     "radiantAltitude": 73.4,
+     "moonUp": false,
+     "zhr": 106.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.4,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 105.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": false,
+     "zhr": 104.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 103.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2028,
+   "maximumUT": "2028-08-12T15:52",
+   "maximumCentral": "2028-08-12T10:52",
+   "bestNight": "2028-08-11",
+   "moonFractionAtMidnight": 0.63,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": 22.5,
+   "moonSetHourCentral": null,
+   "darkHoursWithoutMoon": 0.7,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 46,
+   "bestSeenNoMoon": 81,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.4,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 74.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.8,
+     "radiantAltitude": 11.0,
+     "moonUp": false,
+     "zhr": 75.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.3,
+     "radiantAltitude": 11.5,
+     "moonUp": false,
+     "zhr": 76.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.2,
+     "radiantAltitude": 12.0,
+     "moonUp": false,
+     "zhr": 76.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": false,
+     "zhr": 77.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.7,
+     "moonUp": false,
+     "zhr": 77.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.0,
+     "radiantAltitude": 14.8,
+     "moonUp": false,
+     "zhr": 78.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.1,
+     "radiantAltitude": 16.0,
+     "moonUp": false,
+     "zhr": 79.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.0,
+     "radiantAltitude": 17.4,
+     "moonUp": false,
+     "zhr": 79.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.7,
+     "radiantAltitude": 18.9,
+     "moonUp": false,
+     "zhr": 80.3,
+     "seenWithMoon": 26.0,
+     "seenNoMoon": 26.0
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.2,
+     "radiantAltitude": 20.5,
+     "moonUp": false,
+     "zhr": 80.9,
+     "seenWithMoon": 28.3,
+     "seenNoMoon": 28.3
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.2,
+     "moonUp": true,
+     "zhr": 81.6,
+     "seenWithMoon": 24.8,
+     "seenNoMoon": 30.9
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.6,
+     "radiantAltitude": 24.1,
+     "moonUp": true,
+     "zhr": 82.2,
+     "seenWithMoon": 26.5,
+     "seenNoMoon": 33.6
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.4,
+     "radiantAltitude": 26.1,
+     "moonUp": true,
+     "zhr": 82.9,
+     "seenWithMoon": 28.1,
+     "seenNoMoon": 36.5
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -29.9,
+     "radiantAltitude": 28.2,
+     "moonUp": true,
+     "zhr": 83.5,
+     "seenWithMoon": 29.6,
+     "seenNoMoon": 39.5
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.1,
+     "radiantAltitude": 30.4,
+     "moonUp": true,
+     "zhr": 84.2,
+     "seenWithMoon": 31.1,
+     "seenNoMoon": 42.6
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 32.6,
+     "moonUp": true,
+     "zhr": 84.9,
+     "seenWithMoon": 32.6,
+     "seenNoMoon": 45.8
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 35.0,
+     "moonUp": true,
+     "zhr": 85.5,
+     "seenWithMoon": 34.1,
+     "seenNoMoon": 49.0
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 37.4,
+     "moonUp": true,
+     "zhr": 86.2,
+     "seenWithMoon": 35.6,
+     "seenNoMoon": 52.4
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.3,
+     "radiantAltitude": 39.9,
+     "moonUp": true,
+     "zhr": 86.9,
+     "seenWithMoon": 37.1,
+     "seenNoMoon": 55.7
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.7,
+     "radiantAltitude": 42.4,
+     "moonUp": true,
+     "zhr": 87.6,
+     "seenWithMoon": 38.5,
+     "seenNoMoon": 59.1
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.8,
+     "radiantAltitude": 45.0,
+     "moonUp": true,
+     "zhr": 88.3,
+     "seenWithMoon": 39.8,
+     "seenNoMoon": 62.4
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.5,
+     "radiantAltitude": 47.6,
+     "moonUp": true,
+     "zhr": 89.0,
+     "seenWithMoon": 41.1,
+     "seenNoMoon": 65.7
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -27.9,
+     "radiantAltitude": 50.2,
+     "moonUp": true,
+     "zhr": 89.7,
+     "seenWithMoon": 42.3,
+     "seenNoMoon": 69.0
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.0,
+     "radiantAltitude": 52.9,
+     "moonUp": true,
+     "zhr": 90.5,
+     "seenWithMoon": 43.3,
+     "seenNoMoon": 72.1
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.8,
+     "radiantAltitude": 55.5,
+     "moonUp": true,
+     "zhr": 91.2,
+     "seenWithMoon": 44.3,
+     "seenNoMoon": 75.2
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.4,
+     "radiantAltitude": 58.1,
+     "moonUp": true,
+     "zhr": 91.9,
+     "seenWithMoon": 45.1,
+     "seenNoMoon": 78.1
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.8,
+     "radiantAltitude": 60.7,
+     "moonUp": true,
+     "zhr": 92.7,
+     "seenWithMoon": 45.9,
+     "seenNoMoon": 80.9
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.3,
+     "moonUp": true,
+     "zhr": 93.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.1,
+     "radiantAltitude": 65.7,
+     "moonUp": true,
+     "zhr": 94.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.0,
+     "radiantAltitude": 68.0,
+     "moonUp": true,
+     "zhr": 95.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.8,
+     "radiantAltitude": 70.1,
+     "moonUp": true,
+     "zhr": 95.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.5,
+     "radiantAltitude": 71.9,
+     "moonUp": true,
+     "zhr": 96.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.1,
+     "radiantAltitude": 73.3,
+     "moonUp": true,
+     "zhr": 97.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.4,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 98.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": true,
+     "zhr": 99.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 99.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2029,
+   "maximumUT": "2029-08-12T22:00",
+   "maximumCentral": "2029-08-12T17:00",
+   "bestNight": "2029-08-12",
+   "moonFractionAtMidnight": 0.13,
+   "moonUpAtMidnight": false,
+   "moonRiseHourCentral": null,
+   "moonSetHourCentral": 21.0,
+   "darkHoursWithoutMoon": 6.3,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 73,
+   "bestSeenNoMoon": 73,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.2,
+     "radiantAltitude": 10.8,
+     "moonUp": true,
+     "zhr": 104.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.6,
+     "radiantAltitude": 11.1,
+     "moonUp": true,
+     "zhr": 103.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.1,
+     "radiantAltitude": 11.5,
+     "moonUp": true,
+     "zhr": 102.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.4,
+     "radiantAltitude": 12.1,
+     "moonUp": true,
+     "zhr": 101.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.8,
+     "radiantAltitude": 12.9,
+     "moonUp": true,
+     "zhr": 100.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -8.1,
+     "radiantAltitude": 13.8,
+     "moonUp": true,
+     "zhr": 99.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.2,
+     "radiantAltitude": 14.9,
+     "moonUp": false,
+     "zhr": 99.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.3,
+     "radiantAltitude": 16.2,
+     "moonUp": false,
+     "zhr": 98.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.2,
+     "radiantAltitude": 17.6,
+     "moonUp": false,
+     "zhr": 97.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.9,
+     "radiantAltitude": 19.1,
+     "moonUp": false,
+     "zhr": 96.5,
+     "seenWithMoon": 31.6,
+     "seenNoMoon": 31.6
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.5,
+     "radiantAltitude": 20.7,
+     "moonUp": false,
+     "zhr": 95.7,
+     "seenWithMoon": 33.9,
+     "seenNoMoon": 33.9
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.8,
+     "radiantAltitude": 22.5,
+     "moonUp": false,
+     "zhr": 94.9,
+     "seenWithMoon": 36.3,
+     "seenNoMoon": 36.3
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.9,
+     "radiantAltitude": 24.4,
+     "moonUp": false,
+     "zhr": 94.1,
+     "seenWithMoon": 38.9,
+     "seenNoMoon": 38.9
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.7,
+     "radiantAltitude": 26.4,
+     "moonUp": false,
+     "zhr": 93.3,
+     "seenWithMoon": 41.5,
+     "seenNoMoon": 41.5
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.2,
+     "radiantAltitude": 28.5,
+     "moonUp": false,
+     "zhr": 92.5,
+     "seenWithMoon": 44.1,
+     "seenNoMoon": 44.1
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.4,
+     "radiantAltitude": 30.7,
+     "moonUp": false,
+     "zhr": 91.7,
+     "seenWithMoon": 46.8,
+     "seenNoMoon": 46.8
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.2,
+     "radiantAltitude": 33.0,
+     "moonUp": false,
+     "zhr": 90.9,
+     "seenWithMoon": 49.5,
+     "seenNoMoon": 49.5
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 35.3,
+     "moonUp": false,
+     "zhr": 90.1,
+     "seenWithMoon": 52.1,
+     "seenNoMoon": 52.1
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.8,
+     "radiantAltitude": 37.7,
+     "moonUp": false,
+     "zhr": 89.4,
+     "seenWithMoon": 54.7,
+     "seenNoMoon": 54.7
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 40.2,
+     "moonUp": false,
+     "zhr": 88.6,
+     "seenWithMoon": 57.2,
+     "seenNoMoon": 57.2
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 42.8,
+     "moonUp": false,
+     "zhr": 87.9,
+     "seenWithMoon": 59.7,
+     "seenNoMoon": 59.7
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -31.0,
+     "radiantAltitude": 45.3,
+     "moonUp": false,
+     "zhr": 87.1,
+     "seenWithMoon": 62.0,
+     "seenNoMoon": 62.0
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.7,
+     "radiantAltitude": 48.0,
+     "moonUp": false,
+     "zhr": 86.4,
+     "seenWithMoon": 64.2,
+     "seenNoMoon": 64.2
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.1,
+     "radiantAltitude": 50.6,
+     "moonUp": false,
+     "zhr": 85.7,
+     "seenWithMoon": 66.2,
+     "seenNoMoon": 66.2
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.2,
+     "radiantAltitude": 53.2,
+     "moonUp": false,
+     "zhr": 85.0,
+     "seenWithMoon": 68.1,
+     "seenNoMoon": 68.1
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -24.0,
+     "radiantAltitude": 55.9,
+     "moonUp": false,
+     "zhr": 84.2,
+     "seenWithMoon": 69.7,
+     "seenNoMoon": 69.7
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.6,
+     "radiantAltitude": 58.5,
+     "moonUp": false,
+     "zhr": 83.5,
+     "seenWithMoon": 71.2,
+     "seenNoMoon": 71.2
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -19.0,
+     "radiantAltitude": 61.1,
+     "moonUp": false,
+     "zhr": 82.8,
+     "seenWithMoon": 72.5,
+     "seenNoMoon": 72.5
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.2,
+     "radiantAltitude": 63.6,
+     "moonUp": false,
+     "zhr": 82.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.3,
+     "radiantAltitude": 66.0,
+     "moonUp": false,
+     "zhr": 81.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.2,
+     "radiantAltitude": 68.3,
+     "moonUp": false,
+     "zhr": 80.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -7.0,
+     "radiantAltitude": 70.4,
+     "moonUp": false,
+     "zhr": 80.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.6,
+     "radiantAltitude": 72.1,
+     "moonUp": false,
+     "zhr": 79.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.2,
+     "radiantAltitude": 73.5,
+     "moonUp": false,
+     "zhr": 78.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.3,
+     "moonUp": false,
+     "zhr": 78.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.8,
+     "radiantAltitude": 74.5,
+     "moonUp": false,
+     "zhr": 77.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.4,
+     "radiantAltitude": 74.1,
+     "moonUp": false,
+     "zhr": 76.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2030,
+   "maximumUT": "2030-08-13T04:02",
+   "maximumCentral": "2030-08-12T23:02",
+   "bestNight": "2030-08-12",
+   "moonFractionAtMidnight": 1.0,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": 19.33,
+   "moonSetHourCentral": 30.33,
+   "darkHoursWithoutMoon": 0.0,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 40,
+   "bestSeenNoMoon": 84,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.3,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 99.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.7,
+     "radiantAltitude": 11.1,
+     "moonUp": true,
+     "zhr": 100.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.1,
+     "radiantAltitude": 11.5,
+     "moonUp": true,
+     "zhr": 101.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.3,
+     "radiantAltitude": 12.1,
+     "moonUp": true,
+     "zhr": 101.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.7,
+     "radiantAltitude": 12.9,
+     "moonUp": true,
+     "zhr": 102.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -8.0,
+     "radiantAltitude": 13.8,
+     "moonUp": true,
+     "zhr": 103.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.2,
+     "radiantAltitude": 14.9,
+     "moonUp": true,
+     "zhr": 104.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.2,
+     "radiantAltitude": 16.1,
+     "moonUp": true,
+     "zhr": 105.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.1,
+     "radiantAltitude": 17.5,
+     "moonUp": true,
+     "zhr": 106.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.9,
+     "radiantAltitude": 19.0,
+     "moonUp": true,
+     "zhr": 107.2,
+     "seenWithMoon": 16.1,
+     "seenNoMoon": 34.9
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.4,
+     "radiantAltitude": 20.7,
+     "moonUp": true,
+     "zhr": 108.1,
+     "seenWithMoon": 17.3,
+     "seenNoMoon": 38.1
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.7,
+     "radiantAltitude": 22.4,
+     "moonUp": true,
+     "zhr": 109.0,
+     "seenWithMoon": 18.6,
+     "seenNoMoon": 41.6
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.8,
+     "radiantAltitude": 24.3,
+     "moonUp": true,
+     "zhr": 109.9,
+     "seenWithMoon": 20.0,
+     "seenNoMoon": 45.2
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.6,
+     "radiantAltitude": 26.3,
+     "moonUp": true,
+     "zhr": 109.1,
+     "seenWithMoon": 21.2,
+     "seenNoMoon": 48.4
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.1,
+     "radiantAltitude": 28.4,
+     "moonUp": true,
+     "zhr": 108.2,
+     "seenWithMoon": 22.4,
+     "seenNoMoon": 51.4
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.3,
+     "radiantAltitude": 30.6,
+     "moonUp": true,
+     "zhr": 107.2,
+     "seenWithMoon": 23.6,
+     "seenNoMoon": 54.6
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.1,
+     "radiantAltitude": 32.9,
+     "moonUp": true,
+     "zhr": 106.3,
+     "seenWithMoon": 24.9,
+     "seenNoMoon": 57.7
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 35.2,
+     "moonUp": true,
+     "zhr": 105.4,
+     "seenWithMoon": 26.1,
+     "seenNoMoon": 60.7
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 37.6,
+     "moonUp": true,
+     "zhr": 104.5,
+     "seenWithMoon": 27.4,
+     "seenNoMoon": 63.8
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 40.1,
+     "moonUp": true,
+     "zhr": 103.6,
+     "seenWithMoon": 28.8,
+     "seenNoMoon": 66.7
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.9,
+     "radiantAltitude": 42.6,
+     "moonUp": true,
+     "zhr": 102.7,
+     "seenWithMoon": 30.1,
+     "seenNoMoon": 69.5
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.9,
+     "radiantAltitude": 45.2,
+     "moonUp": true,
+     "zhr": 101.8,
+     "seenWithMoon": 31.5,
+     "seenNoMoon": 72.2
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.6,
+     "radiantAltitude": 47.8,
+     "moonUp": true,
+     "zhr": 100.9,
+     "seenWithMoon": 32.9,
+     "seenNoMoon": 74.8
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.0,
+     "radiantAltitude": 50.5,
+     "moonUp": true,
+     "zhr": 100.0,
+     "seenWithMoon": 34.2,
+     "seenNoMoon": 77.1
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.1,
+     "radiantAltitude": 53.1,
+     "moonUp": true,
+     "zhr": 99.2,
+     "seenWithMoon": 35.6,
+     "seenNoMoon": 79.3
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -24.0,
+     "radiantAltitude": 55.7,
+     "moonUp": true,
+     "zhr": 98.3,
+     "seenWithMoon": 37.1,
+     "seenNoMoon": 81.3
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.6,
+     "radiantAltitude": 58.4,
+     "moonUp": true,
+     "zhr": 97.5,
+     "seenWithMoon": 38.5,
+     "seenNoMoon": 83.0
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -19.0,
+     "radiantAltitude": 61.0,
+     "moonUp": true,
+     "zhr": 96.6,
+     "seenWithMoon": 39.9,
+     "seenNoMoon": 84.5
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.2,
+     "radiantAltitude": 63.5,
+     "moonUp": true,
+     "zhr": 95.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.2,
+     "radiantAltitude": 65.9,
+     "moonUp": true,
+     "zhr": 95.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.1,
+     "radiantAltitude": 68.2,
+     "moonUp": true,
+     "zhr": 94.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.9,
+     "radiantAltitude": 70.3,
+     "moonUp": true,
+     "zhr": 93.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.6,
+     "radiantAltitude": 72.0,
+     "moonUp": true,
+     "zhr": 92.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.2,
+     "radiantAltitude": 73.4,
+     "moonUp": true,
+     "zhr": 91.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.3,
+     "moonUp": false,
+     "zhr": 91.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.8,
+     "radiantAltitude": 74.5,
+     "moonUp": false,
+     "zhr": 90.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.4,
+     "radiantAltitude": 74.1,
+     "moonUp": false,
+     "zhr": 89.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2031,
+   "maximumUT": "2031-08-13T10:15",
+   "maximumCentral": "2031-08-13T05:15",
+   "bestNight": "2031-08-12",
+   "moonFractionAtMidnight": 0.21,
+   "moonUpAtMidnight": false,
+   "moonRiseHourCentral": 26.0,
+   "moonSetHourCentral": null,
+   "darkHoursWithoutMoon": 4.2,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 87,
+   "bestSeenNoMoon": 93,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.3,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 85.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.7,
+     "radiantAltitude": 11.1,
+     "moonUp": false,
+     "zhr": 86.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.2,
+     "radiantAltitude": 11.5,
+     "moonUp": false,
+     "zhr": 86.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.3,
+     "radiantAltitude": 12.1,
+     "moonUp": false,
+     "zhr": 87.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": false,
+     "zhr": 88.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.7,
+     "moonUp": false,
+     "zhr": 88.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.1,
+     "radiantAltitude": 14.8,
+     "moonUp": false,
+     "zhr": 89.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.2,
+     "radiantAltitude": 16.0,
+     "moonUp": false,
+     "zhr": 90.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.1,
+     "radiantAltitude": 17.4,
+     "moonUp": false,
+     "zhr": 91.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.8,
+     "radiantAltitude": 18.9,
+     "moonUp": false,
+     "zhr": 91.8,
+     "seenWithMoon": 29.8,
+     "seenNoMoon": 29.8
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.3,
+     "radiantAltitude": 20.6,
+     "moonUp": false,
+     "zhr": 92.6,
+     "seenWithMoon": 32.5,
+     "seenNoMoon": 32.5
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.3,
+     "moonUp": false,
+     "zhr": 93.3,
+     "seenWithMoon": 35.5,
+     "seenNoMoon": 35.5
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.7,
+     "radiantAltitude": 24.2,
+     "moonUp": false,
+     "zhr": 94.1,
+     "seenWithMoon": 38.6,
+     "seenNoMoon": 38.6
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.5,
+     "radiantAltitude": 26.2,
+     "moonUp": false,
+     "zhr": 94.9,
+     "seenWithMoon": 41.9,
+     "seenNoMoon": 41.9
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.0,
+     "radiantAltitude": 28.3,
+     "moonUp": false,
+     "zhr": 95.7,
+     "seenWithMoon": 45.3,
+     "seenNoMoon": 45.3
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.2,
+     "radiantAltitude": 30.5,
+     "moonUp": false,
+     "zhr": 96.4,
+     "seenWithMoon": 48.9,
+     "seenNoMoon": 48.9
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.1,
+     "radiantAltitude": 32.7,
+     "moonUp": false,
+     "zhr": 97.2,
+     "seenWithMoon": 52.6,
+     "seenNoMoon": 52.6
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 35.1,
+     "moonUp": false,
+     "zhr": 98.0,
+     "seenWithMoon": 56.3,
+     "seenNoMoon": 56.3
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 37.5,
+     "moonUp": false,
+     "zhr": 98.9,
+     "seenWithMoon": 60.2,
+     "seenNoMoon": 60.2
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.4,
+     "radiantAltitude": 40.0,
+     "moonUp": false,
+     "zhr": 99.7,
+     "seenWithMoon": 64.0,
+     "seenNoMoon": 64.0
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.8,
+     "radiantAltitude": 42.5,
+     "moonUp": false,
+     "zhr": 100.5,
+     "seenWithMoon": 67.9,
+     "seenNoMoon": 67.9
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.9,
+     "radiantAltitude": 45.1,
+     "moonUp": true,
+     "zhr": 101.3,
+     "seenWithMoon": 69.1,
+     "seenNoMoon": 71.8
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.6,
+     "radiantAltitude": 47.7,
+     "moonUp": true,
+     "zhr": 102.2,
+     "seenWithMoon": 72.6,
+     "seenNoMoon": 75.6
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.0,
+     "radiantAltitude": 50.3,
+     "moonUp": true,
+     "zhr": 103.0,
+     "seenWithMoon": 75.9,
+     "seenNoMoon": 79.3
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.1,
+     "radiantAltitude": 53.0,
+     "moonUp": true,
+     "zhr": 103.9,
+     "seenWithMoon": 78.8,
+     "seenNoMoon": 82.9
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.9,
+     "radiantAltitude": 55.6,
+     "moonUp": true,
+     "zhr": 104.8,
+     "seenWithMoon": 81.6,
+     "seenNoMoon": 86.5
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.5,
+     "radiantAltitude": 58.2,
+     "moonUp": true,
+     "zhr": 105.7,
+     "seenWithMoon": 84.2,
+     "seenNoMoon": 89.8
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.9,
+     "radiantAltitude": 60.8,
+     "moonUp": true,
+     "zhr": 106.6,
+     "seenWithMoon": 86.6,
+     "seenNoMoon": 93.0
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.4,
+     "moonUp": true,
+     "zhr": 107.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.2,
+     "radiantAltitude": 65.8,
+     "moonUp": true,
+     "zhr": 108.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.1,
+     "radiantAltitude": 68.1,
+     "moonUp": true,
+     "zhr": 109.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.9,
+     "radiantAltitude": 70.2,
+     "moonUp": true,
+     "zhr": 109.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.5,
+     "radiantAltitude": 71.9,
+     "moonUp": true,
+     "zhr": 108.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.1,
+     "radiantAltitude": 73.3,
+     "moonUp": true,
+     "zhr": 107.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 106.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": true,
+     "zhr": 106.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 105.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2032,
+   "maximumUT": "2032-08-12T16:22",
+   "maximumCentral": "2032-08-12T11:22",
+   "bestNight": "2032-08-11",
+   "moonFractionAtMidnight": 0.29,
+   "moonUpAtMidnight": false,
+   "moonRiseHourCentral": null,
+   "moonSetHourCentral": 22.33,
+   "darkHoursWithoutMoon": 5.8,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 80,
+   "bestSeenNoMoon": 80,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.4,
+     "radiantAltitude": 10.8,
+     "moonUp": true,
+     "zhr": 74.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.8,
+     "radiantAltitude": 11.0,
+     "moonUp": true,
+     "zhr": 74.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.3,
+     "radiantAltitude": 11.5,
+     "moonUp": true,
+     "zhr": 75.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.2,
+     "radiantAltitude": 12.0,
+     "moonUp": true,
+     "zhr": 75.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": true,
+     "zhr": 76.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.7,
+     "moonUp": true,
+     "zhr": 77.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.0,
+     "radiantAltitude": 14.8,
+     "moonUp": true,
+     "zhr": 77.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.1,
+     "radiantAltitude": 16.0,
+     "moonUp": true,
+     "zhr": 78.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.0,
+     "radiantAltitude": 17.3,
+     "moonUp": true,
+     "zhr": 78.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.7,
+     "radiantAltitude": 18.8,
+     "moonUp": true,
+     "zhr": 79.4,
+     "seenWithMoon": 24.1,
+     "seenNoMoon": 25.6
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.3,
+     "radiantAltitude": 20.5,
+     "moonUp": false,
+     "zhr": 80.0,
+     "seenWithMoon": 28.0,
+     "seenNoMoon": 28.0
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.2,
+     "moonUp": false,
+     "zhr": 80.6,
+     "seenWithMoon": 30.5,
+     "seenNoMoon": 30.5
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.6,
+     "radiantAltitude": 24.1,
+     "moonUp": false,
+     "zhr": 81.3,
+     "seenWithMoon": 33.2,
+     "seenNoMoon": 33.2
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.4,
+     "radiantAltitude": 26.1,
+     "moonUp": false,
+     "zhr": 81.9,
+     "seenWithMoon": 36.0,
+     "seenNoMoon": 36.0
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -29.9,
+     "radiantAltitude": 28.2,
+     "moonUp": false,
+     "zhr": 82.6,
+     "seenWithMoon": 39.0,
+     "seenNoMoon": 39.0
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.1,
+     "radiantAltitude": 30.4,
+     "moonUp": false,
+     "zhr": 83.2,
+     "seenWithMoon": 42.1,
+     "seenNoMoon": 42.1
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 32.6,
+     "moonUp": false,
+     "zhr": 83.9,
+     "seenWithMoon": 45.2,
+     "seenNoMoon": 45.2
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 35.0,
+     "moonUp": false,
+     "zhr": 84.5,
+     "seenWithMoon": 48.4,
+     "seenNoMoon": 48.4
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 37.4,
+     "moonUp": false,
+     "zhr": 85.2,
+     "seenWithMoon": 51.7,
+     "seenNoMoon": 51.7
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.4,
+     "radiantAltitude": 39.8,
+     "moonUp": false,
+     "zhr": 85.9,
+     "seenWithMoon": 55.0,
+     "seenNoMoon": 55.0
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.7,
+     "radiantAltitude": 42.4,
+     "moonUp": false,
+     "zhr": 86.6,
+     "seenWithMoon": 58.3,
+     "seenNoMoon": 58.3
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.8,
+     "radiantAltitude": 44.9,
+     "moonUp": false,
+     "zhr": 87.3,
+     "seenWithMoon": 61.6,
+     "seenNoMoon": 61.6
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.5,
+     "radiantAltitude": 47.6,
+     "moonUp": false,
+     "zhr": 88.0,
+     "seenWithMoon": 64.9,
+     "seenNoMoon": 64.9
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -27.9,
+     "radiantAltitude": 50.2,
+     "moonUp": false,
+     "zhr": 88.7,
+     "seenWithMoon": 68.1,
+     "seenNoMoon": 68.1
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.0,
+     "radiantAltitude": 52.8,
+     "moonUp": false,
+     "zhr": 89.4,
+     "seenWithMoon": 71.2,
+     "seenNoMoon": 71.2
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.8,
+     "radiantAltitude": 55.5,
+     "moonUp": false,
+     "zhr": 90.1,
+     "seenWithMoon": 74.2,
+     "seenNoMoon": 74.2
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.5,
+     "radiantAltitude": 58.1,
+     "moonUp": false,
+     "zhr": 90.8,
+     "seenWithMoon": 77.1,
+     "seenNoMoon": 77.1
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.9,
+     "radiantAltitude": 60.7,
+     "moonUp": false,
+     "zhr": 91.6,
+     "seenWithMoon": 79.9,
+     "seenNoMoon": 79.9
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.2,
+     "moonUp": false,
+     "zhr": 92.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.1,
+     "radiantAltitude": 65.7,
+     "moonUp": false,
+     "zhr": 93.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.0,
+     "radiantAltitude": 68.0,
+     "moonUp": false,
+     "zhr": 93.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.8,
+     "radiantAltitude": 70.0,
+     "moonUp": false,
+     "zhr": 94.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.5,
+     "radiantAltitude": 71.9,
+     "moonUp": false,
+     "zhr": 95.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.1,
+     "radiantAltitude": 73.3,
+     "moonUp": false,
+     "zhr": 96.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.4,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 97.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": false,
+     "zhr": 97.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 98.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2033,
+   "maximumUT": "2033-08-12T22:29",
+   "maximumCentral": "2033-08-12T17:29",
+   "bestNight": "2033-08-12",
+   "moonFractionAtMidnight": 0.92,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": 21.17,
+   "moonSetHourCentral": null,
+   "darkHoursWithoutMoon": 0.0,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 35,
+   "bestSeenNoMoon": 73,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.2,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 105.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.6,
+     "radiantAltitude": 11.1,
+     "moonUp": false,
+     "zhr": 104.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.1,
+     "radiantAltitude": 11.5,
+     "moonUp": false,
+     "zhr": 103.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.4,
+     "radiantAltitude": 12.1,
+     "moonUp": false,
+     "zhr": 103.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.8,
+     "radiantAltitude": 12.9,
+     "moonUp": false,
+     "zhr": 102.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -8.1,
+     "radiantAltitude": 13.8,
+     "moonUp": false,
+     "zhr": 101.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.2,
+     "radiantAltitude": 14.9,
+     "moonUp": false,
+     "zhr": 100.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.3,
+     "radiantAltitude": 16.2,
+     "moonUp": true,
+     "zhr": 99.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.2,
+     "radiantAltitude": 17.6,
+     "moonUp": true,
+     "zhr": 98.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.9,
+     "radiantAltitude": 19.1,
+     "moonUp": true,
+     "zhr": 97.8,
+     "seenWithMoon": 19.4,
+     "seenNoMoon": 32.0
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.5,
+     "radiantAltitude": 20.7,
+     "moonUp": true,
+     "zhr": 96.9,
+     "seenWithMoon": 20.1,
+     "seenNoMoon": 34.3
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.8,
+     "radiantAltitude": 22.5,
+     "moonUp": true,
+     "zhr": 96.1,
+     "seenWithMoon": 20.9,
+     "seenNoMoon": 36.8
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.9,
+     "radiantAltitude": 24.4,
+     "moonUp": true,
+     "zhr": 95.3,
+     "seenWithMoon": 21.7,
+     "seenNoMoon": 39.3
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.7,
+     "radiantAltitude": 26.4,
+     "moonUp": true,
+     "zhr": 94.5,
+     "seenWithMoon": 22.6,
+     "seenNoMoon": 42.0
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.2,
+     "radiantAltitude": 28.5,
+     "moonUp": true,
+     "zhr": 93.6,
+     "seenWithMoon": 23.6,
+     "seenNoMoon": 44.7
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.4,
+     "radiantAltitude": 30.7,
+     "moonUp": true,
+     "zhr": 92.8,
+     "seenWithMoon": 24.5,
+     "seenNoMoon": 47.4
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.2,
+     "radiantAltitude": 33.0,
+     "moonUp": true,
+     "zhr": 92.1,
+     "seenWithMoon": 25.4,
+     "seenNoMoon": 50.1
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 35.3,
+     "moonUp": true,
+     "zhr": 91.3,
+     "seenWithMoon": 26.3,
+     "seenNoMoon": 52.8
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.8,
+     "radiantAltitude": 37.7,
+     "moonUp": true,
+     "zhr": 90.5,
+     "seenWithMoon": 27.3,
+     "seenNoMoon": 55.4
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 40.2,
+     "moonUp": true,
+     "zhr": 89.7,
+     "seenWithMoon": 28.1,
+     "seenNoMoon": 57.9
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 42.7,
+     "moonUp": true,
+     "zhr": 89.0,
+     "seenWithMoon": 29.0,
+     "seenNoMoon": 60.4
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -31.0,
+     "radiantAltitude": 45.3,
+     "moonUp": true,
+     "zhr": 88.2,
+     "seenWithMoon": 29.9,
+     "seenNoMoon": 62.7
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.7,
+     "radiantAltitude": 47.9,
+     "moonUp": true,
+     "zhr": 87.5,
+     "seenWithMoon": 30.7,
+     "seenNoMoon": 64.9
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.1,
+     "radiantAltitude": 50.6,
+     "moonUp": true,
+     "zhr": 86.7,
+     "seenWithMoon": 31.6,
+     "seenNoMoon": 67.0
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.2,
+     "radiantAltitude": 53.2,
+     "moonUp": true,
+     "zhr": 86.0,
+     "seenWithMoon": 32.4,
+     "seenNoMoon": 68.9
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -24.0,
+     "radiantAltitude": 55.9,
+     "moonUp": true,
+     "zhr": 85.3,
+     "seenWithMoon": 33.2,
+     "seenNoMoon": 70.6
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.6,
+     "radiantAltitude": 58.5,
+     "moonUp": true,
+     "zhr": 84.6,
+     "seenWithMoon": 34.1,
+     "seenNoMoon": 72.1
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -19.0,
+     "radiantAltitude": 61.1,
+     "moonUp": true,
+     "zhr": 83.9,
+     "seenWithMoon": 34.9,
+     "seenNoMoon": 73.4
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.2,
+     "radiantAltitude": 63.6,
+     "moonUp": true,
+     "zhr": 83.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.3,
+     "radiantAltitude": 66.0,
+     "moonUp": true,
+     "zhr": 82.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.2,
+     "radiantAltitude": 68.3,
+     "moonUp": true,
+     "zhr": 81.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -7.0,
+     "radiantAltitude": 70.3,
+     "moonUp": true,
+     "zhr": 81.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.6,
+     "radiantAltitude": 72.1,
+     "moonUp": true,
+     "zhr": 80.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.2,
+     "radiantAltitude": 73.4,
+     "moonUp": true,
+     "zhr": 79.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.3,
+     "moonUp": true,
+     "zhr": 79.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.8,
+     "radiantAltitude": 74.5,
+     "moonUp": true,
+     "zhr": 78.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.4,
+     "radiantAltitude": 74.1,
+     "moonUp": true,
+     "zhr": 77.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2034,
+   "maximumUT": "2034-08-13T04:36",
+   "maximumCentral": "2034-08-12T23:36",
+   "bestNight": "2034-08-12",
+   "moonFractionAtMidnight": 0.01,
+   "moonUpAtMidnight": false,
+   "moonRiseHourCentral": 29.5,
+   "moonSetHourCentral": null,
+   "darkHoursWithoutMoon": 6.3,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 86,
+   "bestSeenNoMoon": 86,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.3,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 98.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.7,
+     "radiantAltitude": 11.1,
+     "moonUp": false,
+     "zhr": 98.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.1,
+     "radiantAltitude": 11.5,
+     "moonUp": false,
+     "zhr": 99.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.3,
+     "radiantAltitude": 12.1,
+     "moonUp": false,
+     "zhr": 100.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.7,
+     "radiantAltitude": 12.9,
+     "moonUp": false,
+     "zhr": 101.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -8.0,
+     "radiantAltitude": 13.8,
+     "moonUp": false,
+     "zhr": 102.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.2,
+     "radiantAltitude": 14.9,
+     "moonUp": false,
+     "zhr": 103.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.2,
+     "radiantAltitude": 16.1,
+     "moonUp": false,
+     "zhr": 103.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.1,
+     "radiantAltitude": 17.5,
+     "moonUp": false,
+     "zhr": 104.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.9,
+     "radiantAltitude": 19.0,
+     "moonUp": false,
+     "zhr": 105.7,
+     "seenWithMoon": 34.4,
+     "seenNoMoon": 34.4
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.4,
+     "radiantAltitude": 20.6,
+     "moonUp": false,
+     "zhr": 106.5,
+     "seenWithMoon": 37.6,
+     "seenNoMoon": 37.6
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.7,
+     "radiantAltitude": 22.4,
+     "moonUp": false,
+     "zhr": 107.4,
+     "seenWithMoon": 41.0,
+     "seenNoMoon": 41.0
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.8,
+     "radiantAltitude": 24.3,
+     "moonUp": false,
+     "zhr": 108.4,
+     "seenWithMoon": 44.6,
+     "seenNoMoon": 44.6
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.6,
+     "radiantAltitude": 26.3,
+     "moonUp": false,
+     "zhr": 109.3,
+     "seenWithMoon": 48.4,
+     "seenNoMoon": 48.4
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.1,
+     "radiantAltitude": 28.4,
+     "moonUp": false,
+     "zhr": 109.8,
+     "seenWithMoon": 52.2,
+     "seenNoMoon": 52.2
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.3,
+     "radiantAltitude": 30.6,
+     "moonUp": false,
+     "zhr": 108.8,
+     "seenWithMoon": 55.3,
+     "seenNoMoon": 55.3
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.1,
+     "radiantAltitude": 32.8,
+     "moonUp": false,
+     "zhr": 107.9,
+     "seenWithMoon": 58.5,
+     "seenNoMoon": 58.5
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 35.2,
+     "moonUp": false,
+     "zhr": 106.9,
+     "seenWithMoon": 61.6,
+     "seenNoMoon": 61.6
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.8,
+     "radiantAltitude": 37.6,
+     "moonUp": false,
+     "zhr": 106.0,
+     "seenWithMoon": 64.7,
+     "seenNoMoon": 64.7
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 40.1,
+     "moonUp": false,
+     "zhr": 105.1,
+     "seenWithMoon": 67.7,
+     "seenNoMoon": 67.7
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.9,
+     "radiantAltitude": 42.6,
+     "moonUp": false,
+     "zhr": 104.2,
+     "seenWithMoon": 70.5,
+     "seenNoMoon": 70.5
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.9,
+     "radiantAltitude": 45.2,
+     "moonUp": false,
+     "zhr": 103.3,
+     "seenWithMoon": 73.3,
+     "seenNoMoon": 73.3
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.6,
+     "radiantAltitude": 47.8,
+     "moonUp": false,
+     "zhr": 102.4,
+     "seenWithMoon": 75.8,
+     "seenNoMoon": 75.8
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.0,
+     "radiantAltitude": 50.4,
+     "moonUp": false,
+     "zhr": 101.5,
+     "seenWithMoon": 78.2,
+     "seenNoMoon": 78.2
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.1,
+     "radiantAltitude": 53.1,
+     "moonUp": false,
+     "zhr": 100.6,
+     "seenWithMoon": 80.4,
+     "seenNoMoon": 80.4
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -24.0,
+     "radiantAltitude": 55.7,
+     "moonUp": false,
+     "zhr": 99.7,
+     "seenWithMoon": 82.4,
+     "seenNoMoon": 82.4
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.6,
+     "radiantAltitude": 58.3,
+     "moonUp": false,
+     "zhr": 98.9,
+     "seenWithMoon": 84.2,
+     "seenNoMoon": 84.2
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -19.0,
+     "radiantAltitude": 60.9,
+     "moonUp": false,
+     "zhr": 98.0,
+     "seenWithMoon": 85.7,
+     "seenNoMoon": 85.7
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.2,
+     "radiantAltitude": 63.5,
+     "moonUp": false,
+     "zhr": 97.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.2,
+     "radiantAltitude": 65.9,
+     "moonUp": false,
+     "zhr": 96.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.1,
+     "radiantAltitude": 68.2,
+     "moonUp": false,
+     "zhr": 95.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.9,
+     "radiantAltitude": 70.2,
+     "moonUp": false,
+     "zhr": 94.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.6,
+     "radiantAltitude": 72.0,
+     "moonUp": true,
+     "zhr": 93.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.2,
+     "radiantAltitude": 73.4,
+     "moonUp": true,
+     "zhr": 93.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 92.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.8,
+     "radiantAltitude": 74.5,
+     "moonUp": true,
+     "zhr": 91.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.4,
+     "radiantAltitude": 74.1,
+     "moonUp": true,
+     "zhr": 90.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2035,
+   "maximumUT": "2035-08-13T10:42",
+   "maximumCentral": "2035-08-13T05:42",
+   "bestNight": "2035-08-12",
+   "moonFractionAtMidnight": 0.71,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": null,
+   "moonSetHourCentral": 25.33,
+   "darkHoursWithoutMoon": 2.8,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 92,
+   "bestSeenNoMoon": 92,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.3,
+     "radiantAltitude": 10.8,
+     "moonUp": true,
+     "zhr": 84.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.7,
+     "radiantAltitude": 11.1,
+     "moonUp": true,
+     "zhr": 85.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.2,
+     "radiantAltitude": 11.5,
+     "moonUp": true,
+     "zhr": 85.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.3,
+     "radiantAltitude": 12.1,
+     "moonUp": true,
+     "zhr": 86.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": true,
+     "zhr": 87.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.8,
+     "moonUp": true,
+     "zhr": 88.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.1,
+     "radiantAltitude": 14.8,
+     "moonUp": true,
+     "zhr": 88.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.2,
+     "radiantAltitude": 16.0,
+     "moonUp": true,
+     "zhr": 89.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.1,
+     "radiantAltitude": 17.4,
+     "moonUp": true,
+     "zhr": 90.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.8,
+     "radiantAltitude": 18.9,
+     "moonUp": true,
+     "zhr": 90.9,
+     "seenWithMoon": 19.0,
+     "seenNoMoon": 29.5
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.3,
+     "radiantAltitude": 20.6,
+     "moonUp": true,
+     "zhr": 91.6,
+     "seenWithMoon": 21.0,
+     "seenNoMoon": 32.2
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.3,
+     "moonUp": true,
+     "zhr": 92.3,
+     "seenWithMoon": 23.2,
+     "seenNoMoon": 35.1
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.7,
+     "radiantAltitude": 24.2,
+     "moonUp": true,
+     "zhr": 93.1,
+     "seenWithMoon": 25.7,
+     "seenNoMoon": 38.2
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.5,
+     "radiantAltitude": 26.2,
+     "moonUp": true,
+     "zhr": 93.9,
+     "seenWithMoon": 28.3,
+     "seenNoMoon": 41.4
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.0,
+     "radiantAltitude": 28.3,
+     "moonUp": true,
+     "zhr": 94.6,
+     "seenWithMoon": 31.3,
+     "seenNoMoon": 44.8
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.2,
+     "radiantAltitude": 30.5,
+     "moonUp": true,
+     "zhr": 95.4,
+     "seenWithMoon": 34.5,
+     "seenNoMoon": 48.4
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.1,
+     "radiantAltitude": 32.7,
+     "moonUp": true,
+     "zhr": 96.2,
+     "seenWithMoon": 38.1,
+     "seenNoMoon": 52.0
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 35.1,
+     "moonUp": true,
+     "zhr": 97.0,
+     "seenWithMoon": 41.8,
+     "seenNoMoon": 55.7
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.7,
+     "radiantAltitude": 37.5,
+     "moonUp": true,
+     "zhr": 97.8,
+     "seenWithMoon": 45.4,
+     "seenNoMoon": 59.5
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.4,
+     "radiantAltitude": 40.0,
+     "moonUp": false,
+     "zhr": 98.6,
+     "seenWithMoon": 63.3,
+     "seenNoMoon": 63.3
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.8,
+     "radiantAltitude": 42.5,
+     "moonUp": false,
+     "zhr": 99.4,
+     "seenWithMoon": 67.1,
+     "seenNoMoon": 67.1
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.9,
+     "radiantAltitude": 45.1,
+     "moonUp": false,
+     "zhr": 100.2,
+     "seenWithMoon": 70.9,
+     "seenNoMoon": 70.9
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.6,
+     "radiantAltitude": 47.7,
+     "moonUp": false,
+     "zhr": 101.1,
+     "seenWithMoon": 74.7,
+     "seenNoMoon": 74.7
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -28.0,
+     "radiantAltitude": 50.3,
+     "moonUp": false,
+     "zhr": 101.9,
+     "seenWithMoon": 78.4,
+     "seenNoMoon": 78.4
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.1,
+     "radiantAltitude": 52.9,
+     "moonUp": false,
+     "zhr": 102.8,
+     "seenWithMoon": 82.0,
+     "seenNoMoon": 82.0
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.9,
+     "radiantAltitude": 55.6,
+     "moonUp": false,
+     "zhr": 103.6,
+     "seenWithMoon": 85.5,
+     "seenNoMoon": 85.5
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.5,
+     "radiantAltitude": 58.2,
+     "moonUp": false,
+     "zhr": 104.5,
+     "seenWithMoon": 88.8,
+     "seenNoMoon": 88.8
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.9,
+     "radiantAltitude": 60.8,
+     "moonUp": false,
+     "zhr": 105.4,
+     "seenWithMoon": 92.0,
+     "seenNoMoon": 92.0
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.3,
+     "moonUp": false,
+     "zhr": 106.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.2,
+     "radiantAltitude": 65.8,
+     "moonUp": false,
+     "zhr": 107.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.1,
+     "radiantAltitude": 68.0,
+     "moonUp": false,
+     "zhr": 108.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.9,
+     "radiantAltitude": 70.1,
+     "moonUp": false,
+     "zhr": 109.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.6,
+     "radiantAltitude": 71.9,
+     "moonUp": false,
+     "zhr": 109.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.2,
+     "radiantAltitude": 73.3,
+     "moonUp": false,
+     "zhr": 109.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.3,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 108.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": false,
+     "zhr": 107.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": false,
+     "zhr": 106.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  },
+  {
+   "year": 2036,
+   "maximumUT": "2036-08-12T16:58",
+   "maximumCentral": "2036-08-12T11:58",
+   "bestNight": "2036-08-11",
+   "moonFractionAtMidnight": 0.78,
+   "moonUpAtMidnight": true,
+   "moonRiseHourCentral": 22.5,
+   "moonSetHourCentral": null,
+   "darkHoursWithoutMoon": 0.7,
+   "bestHourCentral": 28.0,
+   "bestSeenWithMoon": 42,
+   "bestSeenNoMoon": 79,
+   "night": [
+    {
+     "hourCentral": 19.0,
+     "sunAltitude": 9.4,
+     "radiantAltitude": 10.8,
+     "moonUp": false,
+     "zhr": 73.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.333,
+     "sunAltitude": 5.8,
+     "radiantAltitude": 11.1,
+     "moonUp": false,
+     "zhr": 73.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 19.667,
+     "sunAltitude": 2.3,
+     "radiantAltitude": 11.5,
+     "moonUp": false,
+     "zhr": 74.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.0,
+     "sunAltitude": -1.2,
+     "radiantAltitude": 12.0,
+     "moonUp": false,
+     "zhr": 74.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.333,
+     "sunAltitude": -4.6,
+     "radiantAltitude": 12.8,
+     "moonUp": false,
+     "zhr": 75.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 20.667,
+     "sunAltitude": -7.9,
+     "radiantAltitude": 13.7,
+     "moonUp": false,
+     "zhr": 75.9,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.0,
+     "sunAltitude": -11.1,
+     "radiantAltitude": 14.8,
+     "moonUp": false,
+     "zhr": 76.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.333,
+     "sunAltitude": -14.1,
+     "radiantAltitude": 16.0,
+     "moonUp": false,
+     "zhr": 77.1,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 21.667,
+     "sunAltitude": -17.0,
+     "radiantAltitude": 17.3,
+     "moonUp": false,
+     "zhr": 77.7,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 22.0,
+     "sunAltitude": -19.7,
+     "radiantAltitude": 18.8,
+     "moonUp": false,
+     "zhr": 78.3,
+     "seenWithMoon": 25.3,
+     "seenNoMoon": 25.3
+    },
+    {
+     "hourCentral": 22.333,
+     "sunAltitude": -22.3,
+     "radiantAltitude": 20.5,
+     "moonUp": false,
+     "zhr": 78.9,
+     "seenWithMoon": 27.6,
+     "seenNoMoon": 27.6
+    },
+    {
+     "hourCentral": 22.667,
+     "sunAltitude": -24.6,
+     "radiantAltitude": 22.2,
+     "moonUp": true,
+     "zhr": 79.5,
+     "seenWithMoon": 22.0,
+     "seenNoMoon": 30.1
+    },
+    {
+     "hourCentral": 23.0,
+     "sunAltitude": -26.6,
+     "radiantAltitude": 24.1,
+     "moonUp": true,
+     "zhr": 80.2,
+     "seenWithMoon": 23.4,
+     "seenNoMoon": 32.7
+    },
+    {
+     "hourCentral": 23.333,
+     "sunAltitude": -28.5,
+     "radiantAltitude": 26.1,
+     "moonUp": true,
+     "zhr": 80.8,
+     "seenWithMoon": 24.7,
+     "seenNoMoon": 35.5
+    },
+    {
+     "hourCentral": 23.667,
+     "sunAltitude": -30.0,
+     "radiantAltitude": 28.2,
+     "moonUp": true,
+     "zhr": 81.4,
+     "seenWithMoon": 25.8,
+     "seenNoMoon": 38.4
+    },
+    {
+     "hourCentral": 24.0,
+     "sunAltitude": -31.1,
+     "radiantAltitude": 30.3,
+     "moonUp": true,
+     "zhr": 82.1,
+     "seenWithMoon": 27.0,
+     "seenNoMoon": 41.5
+    },
+    {
+     "hourCentral": 24.333,
+     "sunAltitude": -32.0,
+     "radiantAltitude": 32.6,
+     "moonUp": true,
+     "zhr": 82.7,
+     "seenWithMoon": 28.3,
+     "seenNoMoon": 44.6
+    },
+    {
+     "hourCentral": 24.667,
+     "sunAltitude": -32.5,
+     "radiantAltitude": 34.9,
+     "moonUp": true,
+     "zhr": 83.4,
+     "seenWithMoon": 29.6,
+     "seenNoMoon": 47.7
+    },
+    {
+     "hourCentral": 25.0,
+     "sunAltitude": -32.6,
+     "radiantAltitude": 37.4,
+     "moonUp": true,
+     "zhr": 84.0,
+     "seenWithMoon": 30.8,
+     "seenNoMoon": 51.0
+    },
+    {
+     "hourCentral": 25.333,
+     "sunAltitude": -32.4,
+     "radiantAltitude": 39.8,
+     "moonUp": true,
+     "zhr": 84.7,
+     "seenWithMoon": 32.1,
+     "seenNoMoon": 54.2
+    },
+    {
+     "hourCentral": 25.667,
+     "sunAltitude": -31.8,
+     "radiantAltitude": 42.4,
+     "moonUp": true,
+     "zhr": 85.4,
+     "seenWithMoon": 33.4,
+     "seenNoMoon": 57.5
+    },
+    {
+     "hourCentral": 26.0,
+     "sunAltitude": -30.8,
+     "radiantAltitude": 44.9,
+     "moonUp": true,
+     "zhr": 86.0,
+     "seenWithMoon": 34.6,
+     "seenNoMoon": 60.8
+    },
+    {
+     "hourCentral": 26.333,
+     "sunAltitude": -29.5,
+     "radiantAltitude": 47.5,
+     "moonUp": true,
+     "zhr": 86.7,
+     "seenWithMoon": 35.9,
+     "seenNoMoon": 64.0
+    },
+    {
+     "hourCentral": 26.667,
+     "sunAltitude": -27.9,
+     "radiantAltitude": 50.2,
+     "moonUp": true,
+     "zhr": 87.4,
+     "seenWithMoon": 37.1,
+     "seenNoMoon": 67.1
+    },
+    {
+     "hourCentral": 27.0,
+     "sunAltitude": -26.0,
+     "radiantAltitude": 52.8,
+     "moonUp": true,
+     "zhr": 88.1,
+     "seenWithMoon": 38.2,
+     "seenNoMoon": 70.2
+    },
+    {
+     "hourCentral": 27.333,
+     "sunAltitude": -23.9,
+     "radiantAltitude": 55.4,
+     "moonUp": true,
+     "zhr": 88.8,
+     "seenWithMoon": 39.4,
+     "seenNoMoon": 73.2
+    },
+    {
+     "hourCentral": 27.667,
+     "sunAltitude": -21.5,
+     "radiantAltitude": 58.1,
+     "moonUp": true,
+     "zhr": 89.6,
+     "seenWithMoon": 40.5,
+     "seenNoMoon": 76.0
+    },
+    {
+     "hourCentral": 28.0,
+     "sunAltitude": -18.9,
+     "radiantAltitude": 60.7,
+     "moonUp": true,
+     "zhr": 90.3,
+     "seenWithMoon": 41.7,
+     "seenNoMoon": 78.7
+    },
+    {
+     "hourCentral": 28.333,
+     "sunAltitude": -16.1,
+     "radiantAltitude": 63.2,
+     "moonUp": true,
+     "zhr": 91.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 28.667,
+     "sunAltitude": -13.1,
+     "radiantAltitude": 65.6,
+     "moonUp": true,
+     "zhr": 91.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.0,
+     "sunAltitude": -10.0,
+     "radiantAltitude": 67.9,
+     "moonUp": true,
+     "zhr": 92.5,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.333,
+     "sunAltitude": -6.8,
+     "radiantAltitude": 70.0,
+     "moonUp": true,
+     "zhr": 93.3,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 29.667,
+     "sunAltitude": -3.5,
+     "radiantAltitude": 71.8,
+     "moonUp": true,
+     "zhr": 94.0,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.0,
+     "sunAltitude": -0.1,
+     "radiantAltitude": 73.2,
+     "moonUp": true,
+     "zhr": 94.8,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.333,
+     "sunAltitude": 3.4,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 95.6,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 30.667,
+     "sunAltitude": 6.9,
+     "radiantAltitude": 74.5,
+     "moonUp": true,
+     "zhr": 96.4,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    },
+    {
+     "hourCentral": 31.0,
+     "sunAltitude": 10.5,
+     "radiantAltitude": 74.2,
+     "moonUp": true,
+     "zhr": 97.2,
+     "seenWithMoon": 0.0,
+     "seenNoMoon": 0.0
+    }
+   ]
+  }
+ ],
+ "encounters2027": [
+  {
+   "ut": "2027-08-12T19:18",
+   "what": "old dust trail (Jenniskens 2006), probably weak, ZHR about 20"
+  },
+  {
+   "ut": "2027-08-12T23:46",
+   "what": "dust trail (Jenniskens 2006), ZHR listed as 280"
+  },
+  {
+   "ut": "2027-08-13T02:16",
+   "what": "the last dozen trails, 0.015 AU away (Vaubaillon)"
+  },
+  {
+   "ut": "2027-08-13T07:00",
+   "what": "filament of 109P (Jenniskens 2006), ZHR 50"
+  }
+ ],
+ "radiantTimes": {
+  "lowestHourCentral": 19.0,
+  "lowestDegrees": 10.8,
+  "highestDarkHourCentral": 28.0,
+  "highestDarkDegrees": 60.86,
+  "aboveHorizonAllNight": true
+ }
+}
